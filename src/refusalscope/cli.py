@@ -366,6 +366,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import batchshare
 
         return batchshare.main(args_list[1:])
+    if args_list[:1] == ["factshare"]:
+        from . import factshare
+
+        return factshare.main(args_list[1:])
     if args_list[:1] == ["factint"]:
         from . import factint
 

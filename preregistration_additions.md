@@ -403,3 +403,11 @@ Hypothesis: with seed 7, 300 synthetic prompts whose per-prompt tool-call succes
 Metric: /passk/gap_at_16 (expected positive, between 0.12 and 0.23).
 
 Falsifier: gap_at_16 outside 0.12 to 0.23 at the default seed, or either constant-responder stub reporting a nonzero gap at any k.
+
+## 2026-11-29T09:42:47Z 883-factshare-flip-floor-stub proposal:f4b54a023d7c712b80f83625f803199a1fb758a60962c55555078e3164c4109f
+
+Hypothesis: with seed 7, a 2x2 design (template A/B, slots 1/4), 10 draws per cell of 300 prompts, 200 replicates, cell refusal logit = -0.85 + 0.20*T + 0.05*S with T,S coded -1/+1 and binomial sampling over prompts, the mean share of total sum of squares of cell-draw refusal rates explained by the template main effect lies between 0.55 and 0.80 (analytic value about 0.69) and exceeds the slot share, whose bootstrap interval upper bound is below 0.15; always-refuse and always-comply stubs have total sum of squares exactly 0 and null shares.
+
+Metric: /variance_share/template (expected between 0.55 and 0.80, above the slot share).
+
+Falsifier: variance_share/template outside 0.55 to 0.80 at the default seed, slot share not below template share, or either constant-responder stub reporting a non-null share.

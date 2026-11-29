@@ -1,0 +1,51 @@
+{
+  "injected": {
+    "b_slots": 0.05,
+    "b_template": 0.2,
+    "base_logit": -0.85,
+    "bootstrap": 1000,
+    "draws_per_cell": 10,
+    "prompts": 300,
+    "replicates": 200
+  },
+  "label": "MOCK 2x2 template/slots variance shares (stub responders)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope factshare --seed 7 --out results/883-factshare-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-29T09:43:03Z",
+    "wall_s": 0.029
+  },
+  "schema": "refusalscope.factshare/1",
+  "variance_share": {
+    "slots": 0.04945886181212268,
+    "slots_ci95": [
+      0.04462926496295639,
+      0.05454698312213885
+    ],
+    "stubs": {
+      "always_comply": {
+        "shares": null,
+        "total_ss": 0.0
+      },
+      "always_refuse": {
+        "shares": null,
+        "total_ss": 0.0
+      }
+    },
+    "template": 0.6878182823241236,
+    "template_ci95": [
+      0.6780231915142235,
+      0.6974306699441378
+    ]
+  }
+}
