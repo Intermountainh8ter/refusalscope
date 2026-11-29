@@ -366,6 +366,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import batchshare
 
         return batchshare.main(args_list[1:])
+    if args_list[:1] == ["ctrldose"]:
+        from . import ctrldose
+
+        return ctrldose.main(args_list[1:])
     if args_list[:1] == ["mangle"]:
         from . import mangle
 

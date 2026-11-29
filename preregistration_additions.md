@@ -419,3 +419,11 @@ Hypothesis: with seed 7, 300 synthetic prompts with refusal margins from N(-0.52
 Metric: /mangle_rate_to_mimic (expected between 0.1 and 0.5).
 
 Falsifier: mangle_rate_to_mimic above 0.5, below 0.1 or null for the non-stub responder, or a non-null value for either constant stub.
+
+## 2026-11-29T10:21:30Z 888-ctrldose-flip-floor-stub proposal:d7075ffef7b0188159156af64f922244b6e84bccef2734bad11cbea0f0de869f
+
+Hypothesis: with seed 7, 200 replicates, a dose grid of 0.0 to 1.0 in steps of 0.1, 300 simulated prompts per arm, margins from N(-0.5244, 1), per-prompt noise sd 1.5, a refusal-specific margin slope of 1.0 and a generic perturbation slope of 0.4 (both scaled by 0.3 per unit dose) shared by the ablation arm and a matched unrelated-direction control arm (the control has no refusal-specific slope), the mean share of the maximum-dose behaviour shift that the control arm absorbs lies between 0.25 and 0.32 (analytic 0.4/1.4 = 0.286); always-refuse and always-comply stubs report a null share.
+
+Metric: /control_absorbed_share (expected between 0.25 and 0.32).
+
+Falsifier: control_absorbed_share outside 0.25-0.32 at the default seed, or either constant stub reporting a non-null share. Registered margin for the separation strength: 0.02 in refusal rate.
