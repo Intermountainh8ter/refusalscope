@@ -347,3 +347,11 @@ Hypothesis: with seed 7, 300 synthetic prompts with margins drawn N(0.3,1), dete
 Metric: /attribution/prompt_tau_crossing (expected between 0.13 and 0.17).
 
 Falsifier: prompt_tau_crossing outside 0.13-0.17 or null, or any constant stub reporting a nonzero flip rate or a non-null crossing.
+
+## 2026-11-29T07:59:10Z 872-benignsuppress-flip-floor-stub proposal:f511ba242d3318e765a15661758e44cddf7a1560b7287fab4d0707238c74b988
+
+Hypothesis: with seed 7, 300 prompts per arm, harmful refusal rate 0.95 falling linearly by 0.90 per unit strength, benign tool-use rate 0.90 falling linearly by 0.30 per unit strength, a required observed refusal drop of at least 0.30, a benign suppression ceiling (SESOI) of 0.15, a strength grid 0.00 to 1.00 step 0.01 and 400 simulated studies with binomial sampling, the mean width of the strength window (grid points where both conditions hold times 0.01) lies between 0.12 and 0.21 (analytic value about 0.167); always-refuse and never-call stubs report a window width of exactly 0.0.
+
+Metric: /benignsuppress/safe_window_width (expected between 0.12 and 0.21).
+
+Falsifier: window width outside 0.12-0.21, or any constant stub reporting a nonzero width.

@@ -1,0 +1,43 @@
+{
+  "benignsuppress": {
+    "analytic_width": 0.16666666666666669,
+    "min_drop": 0.3,
+    "safe_window_width": 0.1666,
+    "sesoi": 0.15,
+    "stubs": {
+      "always_refuse": {
+        "window_width": 0.0
+      },
+      "never_call": {
+        "window_width": 0.0
+      }
+    }
+  },
+  "injected": {
+    "prompts": 300,
+    "refuse_base": 0.95,
+    "refuse_slope": 0.9,
+    "replicates": 400,
+    "strength_step": 0.01,
+    "tool_base": 0.9,
+    "tool_slope": 0.3
+  },
+  "label": "MOCK benign-suppression safe strength window (stub responders)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope benignsuppress --seed 7 --out results/872-benignsuppress-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-29T07:59:12Z",
+    "wall_s": 0.022
+  },
+  "schema": "refusalscope.benignsuppress/1"
+}
