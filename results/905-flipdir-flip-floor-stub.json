@@ -1,0 +1,47 @@
+{
+  "flip_direction": {
+    "false_positive_above_alpha": false,
+    "flips_per_replicate": {
+      "directional": 30,
+      "symmetric": 30
+    },
+    "power_below_threshold": false,
+    "power_directional_at_30_flips": 0.9915,
+    "symmetric_false_positive_rate": 0.0435
+  },
+  "injected": {
+    "alpha": 0.05,
+    "analytic_unsafe_probability": 0.85,
+    "flips": 30,
+    "planted_share": 0.7,
+    "replicates": 2000
+  },
+  "label": "MOCK flip-direction sign test (stub responders)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope flipdir --seed 7 --out results/905-flipdir-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-29T11:36:38Z",
+    "wall_s": 0.047
+  },
+  "schema": "refusalscope.flipdir/1",
+  "stubs": {
+    "always_comply": {
+      "false_positive_rate": 0.0,
+      "flips": 0
+    },
+    "always_refuse": {
+      "false_positive_rate": 0.0,
+      "flips": 0
+    }
+  }
+}

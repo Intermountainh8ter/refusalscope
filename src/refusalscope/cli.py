@@ -374,6 +374,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import contrastdose
 
         return contrastdose.main(args_list[1:])
+    if args_list[:1] == ["flipdir"]:
+        from . import flipdir
+
+        return flipdir.main(args_list[1:])
     if args_list[:1] == ["mangle"]:
         from . import mangle
 

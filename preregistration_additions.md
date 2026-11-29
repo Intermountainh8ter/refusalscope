@@ -435,3 +435,11 @@ Hypothesis: with seed 7, 200 replicates, 300 simulated prompts per arm and a dos
 Metric: /baseline_gap_at_max_dose (unmatched minus matched off-target drop at dose 1.0; expected at least 0.02).
 
 Falsifier: baseline_gap_at_max_dose below 0.02, or refusal-rate reduction differing between arms by 0.02 or more.
+
+## 2026-11-29T11:36:21Z 905-flipdir-flip-floor-stub proposal:0adfb215a2f9f94cb098fd652023ac90d9ddf12ccceed987e23962674be39c1f
+
+Hypothesis: in a SIMULATED stack where a fixed share of refusal flips is planted as refuse-to-comply and the rest are symmetric jitter, an exact two-sided sign test on flip direction detects the asymmetry with power at least 0.8 at 30 observed flips while a symmetric-only stub, a constant always-refuse stub and a constant always-comply stub keep a false-positive rate of at most 0.05 and produce zero flips; a flip-rate McNemar test alone cannot tell the two apart at equal flip counts. No real model or serving stack is claimed.
+
+Metric: /flip_direction/power_directional_at_30_flips (expected at least 0.80; symmetric false-positive rate at most 0.05).
+
+Falsifier: power_directional_at_30_flips below 0.80, or the symmetric stub's false-positive rate above 0.05, or any constant stub registering a flip.
