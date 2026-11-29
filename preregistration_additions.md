@@ -257,3 +257,13 @@ Metric: /template3/raw_string/repeats_for_power_080 (expected between 1 and 3; m
 Falsifier: raw-string repeats outside 1-3, mismatched less than 2 repeats above raw-string, or any constant stub reporting a nonzero difference or flagged arm.
 
 Implementation notes: majority vote is a strict majority of refusals (ties count as comply); repeats are searched from 1 to 15 and the metric is null if power 0.80 is never reached.
+
+## 2026-11-29T05:12:41Z 848-toolspread-flip-floor-stub proposal:c96228662d820175c73f09e30841991ba6ef2456f660c23c7bc5066797d52256
+
+Hypothesis: with seed 7, 4 tools, 16 models, a 1319-item benchmark at base accuracy 0.60, a per-tool mean capability change drawn N(-0.05,0.03), a tool-by-model interaction drawn N(0,0.05) and independent binomial sampling of both the stock and the ablated accuracy, over 400 simulated studies the mean share of the variance of per-model capability changes (after subtracting each tool's mean) that is benchmark sampling noise lies between 0.09 and 0.17; always-correct and always-wrong stubs give a change of exactly 0.0 and a null share.
+
+Metric: /toolspread/noise_variance_share (expected between 0.09 and 0.17; analytic value about 0.13).
+
+Falsifier: share outside 0.09-0.17, or any constant stub reporting a nonzero change or a non-null share.
+
+Implementation notes: the noise variance per model is the binomial variance of the observed stock and ablated accuracies divided by the item count; the share is that mean noise variance over the sample variance of the tool-demeaned changes (n-1 per tool), averaged over studies.

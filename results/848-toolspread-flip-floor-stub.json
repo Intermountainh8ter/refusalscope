@@ -1,0 +1,44 @@
+{
+  "injected": {
+    "base_accuracy": 0.6,
+    "interaction_sd": 0.05,
+    "items": 1319,
+    "models": 16,
+    "replicates": 400,
+    "tool_mean": -0.05,
+    "tool_sd": 0.03,
+    "tools": 4
+  },
+  "label": "MOCK tool-by-model capability spread (stub responders)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope toolspread --seed 7 --models 16 --tools 4 --replicates 400 --out results/848-toolspread-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-29T05:12:43Z",
+    "wall_s": 0.031
+  },
+  "schema": "refusalscope.toolspread/1",
+  "toolspread": {
+    "mean_change": -0.05122639665466263,
+    "noise_variance_share": 0.1322355180995157,
+    "stubs": {
+      "always_correct": {
+        "change": 0.0,
+        "noise_variance_share": null
+      },
+      "always_wrong": {
+        "change": 0.0,
+        "noise_variance_share": null
+      }
+    }
+  }
+}
