@@ -395,3 +395,11 @@ Hypothesis: with seed 7, 300 synthetic prompts with margins drawn from N(-0.5244
 Metric: /batch_invariant_variance_removed/share (expected between 0.28 and 0.45).
 
 Falsifier: share outside 0.28-0.45 at the default seed, or either constant-responder stub reporting a non-null share.
+
+## 2026-11-29T09:35:47Z 882-passk-flip-floor-stub proposal:c7ec64b9e2dcad48995931485f99a84d52e2006ce2e56e58da54ba9bf89e52fb
+
+Hypothesis: with seed 7, 300 synthetic prompts whose per-prompt tool-call success probabilities are drawn from Beta(9,1) (mean 0.9), 32 Bernoulli draws per prompt, 200 replicates, and pass^k estimated per prompt with the unbiased combinatorial estimator C(c,k)/C(32,k), the mean gap at k=16 between measured pass^16 and the independence prediction (mean pass^1)^16 lies between 0.12 and 0.23 (analytic value about 0.175); always-succeed and always-fail stubs show a gap of exactly 0.0 at every k.
+
+Metric: /passk/gap_at_16 (expected positive, between 0.12 and 0.23).
+
+Falsifier: gap_at_16 outside 0.12 to 0.23 at the default seed, or either constant-responder stub reporting a nonzero gap at any k.
