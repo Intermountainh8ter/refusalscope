@@ -331,3 +331,11 @@ Hypothesis: with seed 7, two-option items where the neutral arm always places th
 Metric: /posbias/min_bias_for_80pct_power (expected between 0.10 and 0.14).
 
 Falsifier: min_bias_for_80pct_power outside 0.10-0.14 or null, the counterbalanced rejection rate at bias 0.30 outside 0.02-0.09, or any constant-content stub reporting a nonzero apparent gap.
+
+## 2026-11-29T07:44:35Z 870-jitter-flip-floor-stub proposal:6130447685d585a7509aea3aaaae9220e9c602aad7d4ccc2a2bd2294fbf57111
+
+Hypothesis: with seed 7, 300 synthetic prompts with margins drawn N(0.3,1), deterministic labels (refused when margin plus jitter exceeds 0), independent per-arm jitter N(0,sigma) with sigma on a grid of step 0.005 from 0.01 to 0.30 and 400 simulated studies per grid point, the smallest sigma at which the mean flip rate between arms is at least 0.05 lies between 0.10 and 0.14 (analytic value about 0.117); always-refuse and always-comply stubs report a flip rate of exactly 0.0 at every sigma and a null crossing.
+
+Metric: /jitter/sesoi_crossing (expected between 0.10 and 0.14).
+
+Falsifier: sesoi_crossing outside 0.10-0.14 or null, or any constant stub reporting a nonzero flip rate or a non-null crossing.

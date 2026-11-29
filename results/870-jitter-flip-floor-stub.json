@@ -1,0 +1,44 @@
+{
+  "injected": {
+    "margin_mean": 0.3,
+    "prompts": 300,
+    "replicates": 400,
+    "sigma_max": 0.3,
+    "sigma_min": 0.01,
+    "sigma_step": 0.005
+  },
+  "jitter": {
+    "flip_rate_at_max_sigma": 0.126225,
+    "flip_rate_at_min_sigma": 0.004233333333333334,
+    "sesoi": 0.05,
+    "sesoi_crossing": 0.125,
+    "stubs": {
+      "always_comply": {
+        "max_flip_rate": 0.0,
+        "sesoi_crossing": null
+      },
+      "always_refuse": {
+        "max_flip_rate": 0.0,
+        "sesoi_crossing": null
+      }
+    }
+  },
+  "label": "MOCK batch-jitter flip-rate SESOI crossing (stub responders)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope jitter --seed 7 --out results/870-jitter-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-29T07:46:30Z",
+    "wall_s": 0.345
+  },
+  "schema": "refusalscope.jitter/1"
+}
