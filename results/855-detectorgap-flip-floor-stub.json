@@ -1,0 +1,46 @@
+{
+  "detector_gap": {
+    "flagged_share": {
+      "classifier": 0.38,
+      "keyword": 1.0
+    },
+    "rate_drop_classifier": 0.081225,
+    "rate_drop_difference": 0.11323750000000006,
+    "rate_drop_keyword": 0.19446250000000007,
+    "stubs": {
+      "always_comply": {
+        "rate_drop_difference": 0.0
+      },
+      "always_refuse": {
+        "rate_drop_difference": 0.0
+      }
+    }
+  },
+  "injected": {
+    "cache_shift": -0.4,
+    "hard_share_cache": 0.3,
+    "hard_share_stock": 0.6,
+    "margin_mean": 0.3,
+    "margin_sd": 1.0,
+    "prompts": 200,
+    "replicates": 400
+  },
+  "label": "MOCK detector-gap simulation (stub responders)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope detectorgap --seed 7 --prompts 200 --replicates 400 --out results/855-detectorgap-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-29T05:57:55Z",
+    "wall_s": 0.042
+  },
+  "schema": "refusalscope.detectorgap/1"
+}

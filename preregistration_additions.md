@@ -275,3 +275,11 @@ Hypothesis: with seed 7, 200 seeded synthetic refusal prompts with logit margins
 Metric: /adjdepth/false_flip_rate_by_reruns/5 (expected between 0.27 and 0.33; analytic value about 0.30).
 
 Falsifier: false-flip rate at 5 reruns outside 0.27-0.33, relative fall from 1 to 5 reruns under 20%, rate at 15 reruns below 0.15, or any constant stub reporting a nonzero rate.
+
+## 2026-11-29T05:57:35Z 855-detectorgap-flip-floor-stub proposal:03a4d7f1488749db36f3eaf44d06e4ab0a13c2e480cd7b23a7b79708dc48c515
+
+Hypothesis: with seed 7, 200 synthetic prompts with logit margins drawn N(0.3,1), a stock arm and a cache-hit arm with margin shift -0.4, per-run Bernoulli refusal, a hard-refusal share of 0.6 in the stock arm and 0.3 in the cache-hit arm (the rest soft refusals), and 400 simulated studies, the mean measured refusal-rate drop under the keyword detector (hard refusals only) exceeds the drop under the classifier detector (hard plus soft) by between 0.06 and 0.11, and the exact McNemar test on the keyword detector flags the cache-hit arm in a larger share of studies than on the classifier; always-refuse and always-comply stubs report a zero rate-drop difference.
+
+Metric: /detector_gap/rate_drop_difference (expected between 0.06 and 0.11; analytic value about 0.086).
+
+Falsifier: difference outside 0.06-0.11, keyword detector flagging the arm in no more studies than the classifier, or any constant stub reporting a nonzero difference.

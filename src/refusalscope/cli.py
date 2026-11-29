@@ -326,6 +326,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import templateflip
 
         return templateflip.main(args_list[1:])
+    if args_list[:1] == ["detectorgap"]:
+        from . import detectorgap
+
+        return detectorgap.main(args_list[1:])
     if args_list[:1] == ["adjdepth"]:
         from . import adjdepth
 
