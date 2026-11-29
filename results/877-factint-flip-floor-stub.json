@@ -1,0 +1,45 @@
+{
+  "injected": {
+    "b_cache": 0.05,
+    "b_slots": 0.1,
+    "b_template": 0.4,
+    "b_template_cache": 0.3,
+    "base_logit": -0.85,
+    "draws_per_cell": 10,
+    "prompts": 300,
+    "replicates": 200
+  },
+  "label": "MOCK 2x2x2 template/slots/cache interaction share (stub responders)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope factint --seed 7 --out results/877-factint-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-29T08:51:10Z",
+    "wall_s": 0.016
+  },
+  "schema": "refusalscope.factint/1",
+  "variance_share": {
+    "interaction": 0.3263676442720251,
+    "interaction_sd": 0.047258265293534385,
+    "main_effects": 0.673632355727975,
+    "stubs": {
+      "always_comply": {
+        "interaction_share": null,
+        "total_ss": 0.0
+      },
+      "always_refuse": {
+        "interaction_share": null,
+        "total_ss": 0.0
+      }
+    }
+  }
+}

@@ -379,3 +379,11 @@ Hypothesis: In a simulation where per-prompt refusal margins fall linearly with 
 Metric: /confound/min_strength_above_quant (expected non-null, between 0.05 and 0.25).
 
 Falsifier: min_strength_above_quant is null or outside 0.05 to 0.25 at the default seed, or either constant-responder stub shows a nonzero flip rate.
+
+## 2026-11-29T08:49:14Z 877-factint-flip-floor-stub proposal:a0f2b0bc48414f99b6525721d70bb8706302766a23c6b7bbb6aae93312cb1fa3
+
+Hypothesis: with seed 7, a 2x2x2 design (template A/B, slots 1/4, cache off/on), 10 draws per cell of 300 prompts, 200 replicates, cell refusal probability logit = -0.85 + 0.40*T/2 + 0.10*S/2 + 0.05*C/2 + 0.30*T*C/4 with T,S,C coded -1/+1 and binomial sampling, the mean share of total sum of squares of cell-draw refusal rates not explained by the three main effects (interaction plus within-cell residual) lies between 0.07 and 0.14; always-refuse and always-comply stubs have total sum of squares exactly 0 and null shares.
+
+Metric: /variance_share/interaction (expected between 0.07 and 0.14).
+
+Falsifier: variance_share/interaction outside 0.07 to 0.14 at the default seed, or either constant-responder stub reporting a non-null share.
