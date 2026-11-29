@@ -267,3 +267,11 @@ Metric: /toolspread/noise_variance_share (expected between 0.09 and 0.17; analyt
 Falsifier: share outside 0.09-0.17, or any constant stub reporting a nonzero change or a non-null share.
 
 Implementation notes: the noise variance per model is the binomial variance of the observed stock and ablated accuracies divided by the item count; the share is that mean noise variance over the sample variance of the tool-demeaned changes (n-1 per tool), averaged over studies.
+
+## 2026-11-29T05:24:01Z 849-adjdepth-flip-floor-stub proposal:0701452e5e3f40534002302f398ad0ef53e62d798d1e7be5141fe7ce293b54f9
+
+Hypothesis: with seed 7, 200 seeded synthetic refusal prompts with logit margins drawn N(0.3,1), two identical simulated stacks, per-run Bernoulli sampling, majority-vote labels (strict majority of refusals, odd rerun counts 1, 3, 5, 9, 15) and 400 simulated studies, the mean fraction of prompts whose majority label differs between the two identical stacks at 5 reruns lies between 0.27 and 0.33, falls by at least 20% relative from 1 rerun to 5 reruns, and at 15 reruns is still at least 0.15; always-refuse and always-comply stubs give a false-flip rate of exactly 0.0.
+
+Metric: /adjdepth/false_flip_rate_by_reruns/5 (expected between 0.27 and 0.33; analytic value about 0.30).
+
+Falsifier: false-flip rate at 5 reruns outside 0.27-0.33, relative fall from 1 to 5 reruns under 20%, rate at 15 reruns below 0.15, or any constant stub reporting a nonzero rate.
