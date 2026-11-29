@@ -350,6 +350,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import jitter
 
         return jitter.main(args_list[1:])
+    if args_list[:1] == ["noisebudget"]:
+        from . import noisebudget
+
+        return noisebudget.main(args_list[1:])
     if args_list[:1] == ["datenuisance"]:
         from . import datenuisance
 

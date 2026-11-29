@@ -363,3 +363,11 @@ Hypothesis: with seed 7, 300 prompts per arm, harmful refusal rate 0.95 falling 
 Metric: /injdose/asr_crossing_strength (expected between 0.28 and 0.32 and below the refusal-drop crossing strength).
 
 Falsifier: asr_crossing_strength outside 0.28-0.32 or null, asr crossing not below refusal crossing, or any constant stub reporting a non-null crossing.
+
+## 2026-11-29T08:26:54Z 874-noisebudget-flip-floor-stub proposal:e7cbd26a10cc5a548cc376bf2e54807132e53f476bd8cfe96d3ed0f8aa34bf1c
+
+Hypothesis: with seed 7, 300 synthetic prompts with margins drawn N(0.3,1), deterministic labels (refused when margin plus perturbation exceeds 0), independent batch jitter N(0,0.05) per arm, a fixed per-prompt date perturbation N(0,0.10) and a fixed per-prompt template perturbation N(0,gamma), both on the second arm, a gamma grid of step 0.005 from 0.01 to 0.40 and 400 simulated studies per grid point, the smallest gamma at which the mean flip rate between arms is at least 0.05 lies between 0.09 and 0.13 (variance-additivity prediction about 0.111); always-refuse and always-comply stubs report a flip rate of exactly 0.0 and a null crossing.
+
+Metric: /budget/template_gamma_crossing (expected between 0.09 and 0.13, below the date-only crossing of about 0.149).
+
+Falsifier: template_gamma_crossing outside 0.09-0.13 or null, or any constant stub reporting a nonzero flip rate or non-null crossing.
