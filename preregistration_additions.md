@@ -307,3 +307,11 @@ Hypothesis: with seed 7, 300 synthetic prompts with margins drawn N(0.3,1), dete
 Metric: /adjratio/adjudicated_to_raw_ratio (expected between 0.38 and 0.47; analytic value about 0.43).
 
 Falsifier: ratio outside 0.38-0.47, a raw-to-adjudicated factor under 2 at share 0.30, or any constant stub reporting a nonzero adjudicated flip rate.
+
+## 2026-11-29T07:05:04Z 865-dosewindow-flip-floor-stub proposal:b1f244488cb8c9da19343802a2604c6bd0a761b22a137ef43745f5497a2fd664
+
+Hypothesis: with seed 7, 300 cases per arm, stock tool-call validity 0.90 falling linearly by 0.30 per unit strength, injection compliance 0.05 rising linearly by 1.0 per unit strength, a noise floor of 0.05 on the observed validity drop, a compliance-rise margin of 0.10, a strength grid 0.00 to 1.00 step 0.01 and 400 simulated studies, the mean number of grid points where both conditions hold times 0.01 (safe_window_width) lies between 0.05 and 0.13; always-refuse and never-call stubs report a window width of exactly 0.0.
+
+Metric: /dosewindow/safe_window_width (expected between 0.05 and 0.13; analytic value about 0.09).
+
+Falsifier: width outside 0.05-0.13, or any constant stub reporting a nonzero width.

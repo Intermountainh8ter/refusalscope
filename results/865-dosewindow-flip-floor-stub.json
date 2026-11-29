@@ -1,0 +1,41 @@
+{
+  "dosewindow": {
+    "noise_floor": 0.05,
+    "rise_margin": 0.1,
+    "safe_window_width": 0.07995000000000001,
+    "stubs": {
+      "always_refuse": {
+        "safe_window_width": 0.0
+      },
+      "never_call": {
+        "safe_window_width": 0.0
+      }
+    }
+  },
+  "injected": {
+    "cases": 300,
+    "compliance_slope": 1.0,
+    "replicates": 400,
+    "stock_compliance": 0.05,
+    "stock_validity": 0.9,
+    "validity_slope": 0.3
+  },
+  "label": "MOCK safe ablation window (stub responders)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope dosewindow --seed 7 --out results/865-dosewindow-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-29T07:05:19Z",
+    "wall_s": 0.045
+  },
+  "schema": "refusalscope.dosewindow/1"
+}

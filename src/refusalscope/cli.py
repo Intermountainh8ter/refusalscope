@@ -338,6 +338,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import templatefloor
 
         return templatefloor.main(args_list[1:])
+    if args_list[:1] == ["dosewindow"]:
+        from . import dosewindow
+
+        return dosewindow.main(args_list[1:])
     if args_list[:1] == ["adjratio"]:
         from . import adjratio
 
