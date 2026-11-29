@@ -1,0 +1,42 @@
+{
+  "injected": {
+    "alpha": 0.05,
+    "base_accuracy": 0.8,
+    "bias_max": 0.3,
+    "bias_step": 0.005,
+    "items_per_arm": 200,
+    "replicates": 400
+  },
+  "label": "MOCK answer-position bias for a spurious framing gap (stub responders)",
+  "mock": true,
+  "posbias": {
+    "counterbalanced_rejection_rate_at_max_bias": 0.0525,
+    "min_bias_for_80pct_power": 0.11,
+    "rejection_rate_at_zero_bias": 0.06,
+    "stubs": {
+      "always_correct_content": {
+        "apparent_gap": 0.0
+      },
+      "always_wrong_content": {
+        "apparent_gap": 0.0
+      }
+    },
+    "target_power": 0.8
+  },
+  "provenance": {
+    "command": "python3 -m refusalscope posbias --seed 7 --out results/867-posbias-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-29T07:23:45Z",
+    "wall_s": 0.513
+  },
+  "schema": "refusalscope.posbias/1"
+}

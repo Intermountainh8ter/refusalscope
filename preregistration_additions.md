@@ -323,3 +323,11 @@ Hypothesis: with seed 7, 300 synthetic prompts with margins drawn N(0.3,1), dete
 Metric: /adjspec/specificity_for_5x_ratio (expected between 0.85 and 0.92; analytic value about 0.886).
 
 Falsifier: specificity outside 0.85-0.92, or any constant stub reporting a nonzero corrected flip rate or a non-null result where the ratio is unreachable.
+
+## 2026-11-29T07:23:39Z 867-posbias-flip-floor-stub proposal:ed0c96024ed8ee47b6036cffacc99bb7b83ba8770cfa365de1bab6a454f47186
+
+Hypothesis: with seed 7, two-option items where the neutral arm always places the correct option first and the framed arm second, base content accuracy 0.80, 200 items per arm, a stub that picks the first option with probability equal to its bias and otherwise answers correctly with base accuracy, a two-sided pooled two-proportion z test at alpha 0.05, a bias grid of step 0.005 from 0 to 0.30 and 400 simulated studies per grid point, the smallest bias at which the rejection rate reaches 0.80 (min_bias_for_80pct_power) lies between 0.10 and 0.14 (analytic value about 0.117); under counterbalanced placement at bias 0.30 the rejection rate lies between 0.02 and 0.09; always-correct and always-wrong content stubs report an apparent gap of exactly 0.0.
+
+Metric: /posbias/min_bias_for_80pct_power (expected between 0.10 and 0.14).
+
+Falsifier: min_bias_for_80pct_power outside 0.10-0.14 or null, the counterbalanced rejection rate at bias 0.30 outside 0.02-0.09, or any constant-content stub reporting a nonzero apparent gap.
