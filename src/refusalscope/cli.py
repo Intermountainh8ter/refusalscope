@@ -366,6 +366,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import batchshare
 
         return batchshare.main(args_list[1:])
+    if args_list[:1] == ["mangle"]:
+        from . import mangle
+
+        return mangle.main(args_list[1:])
     if args_list[:1] == ["factshare"]:
         from . import factshare
 

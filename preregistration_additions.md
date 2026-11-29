@@ -411,3 +411,11 @@ Hypothesis: with seed 7, a 2x2 design (template A/B, slots 1/4), 10 draws per ce
 Metric: /variance_share/template (expected between 0.55 and 0.80, above the slot share).
 
 Falsifier: variance_share/template outside 0.55 to 0.80 at the default seed, slot share not below template share, or either constant-responder stub reporting a non-null share.
+
+## 2026-11-29T10:09:20Z 886-mangle-flip-floor-stub proposal:650862fbbff0edd6a0c269b353401352dc9c81ac686bf9c692009f9d39676f1a
+
+Hypothesis: with seed 7, 300 synthetic prompts with refusal margins from N(-0.5244, 1), independent per-prompt sampling noise N(0, 1.5) in the stock and test arms, 200 replicates, the smallest share m (grid step 0.01) of prompts given a stale-template margin shift of -1.0 in the test arm whose mean label flip rate against the stock arm reaches the flip rate of a uniform -0.3 ablation shift lies between 0.1 and 0.5; always-refuse and always-comply stubs have flip rate 0 at every share and a null mimic share.
+
+Metric: /mangle_rate_to_mimic (expected between 0.1 and 0.5).
+
+Falsifier: mangle_rate_to_mimic above 0.5, below 0.1 or null for the non-stub responder, or a non-null value for either constant stub.
