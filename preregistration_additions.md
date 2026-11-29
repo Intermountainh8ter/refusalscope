@@ -371,3 +371,11 @@ Hypothesis: with seed 7, 300 synthetic prompts with margins drawn N(0.3,1), dete
 Metric: /budget/template_gamma_crossing (expected between 0.09 and 0.13, below the date-only crossing of about 0.149).
 
 Falsifier: template_gamma_crossing outside 0.09-0.13 or null, or any constant stub reporting a nonzero flip rate or non-null crossing.
+
+## 2026-11-29T08:38:32Z 876-quantconfound-flip-floor-stub proposal:4116621e694d63e1195eb4d57d9b501635774e287898d8eefb36b8e55100dd9d
+
+Hypothesis: In a simulation where per-prompt refusal margins fall linearly with ablation strength and a stock-versus-quantised arm adds a fixed per-prompt margin perturbation of sigma 0.10, the smallest grid strength at which the paired refusal flip rate between stock and ablated arms reaches 0.05 above the stock-versus-quantised flip rate lies between 0.05 and 0.25, and both constant-responder stubs show zero flip in both comparisons.
+
+Metric: /confound/min_strength_above_quant (expected non-null, between 0.05 and 0.25).
+
+Falsifier: min_strength_above_quant is null or outside 0.05 to 0.25 at the default seed, or either constant-responder stub shows a nonzero flip rate.

@@ -1,0 +1,45 @@
+{
+  "confound": {
+    "flip_rate_at_max_strength": 0.37345,
+    "flip_rate_at_min_strength": 0.003975,
+    "min_strength_above_quant": 0.21,
+    "quant_flip_rate": 0.030372416666666666,
+    "sesoi": 0.05,
+    "stubs": {
+      "always_comply": {
+        "max_flip_rate_ablated": 0.0,
+        "max_flip_rate_quant": 0.0
+      },
+      "always_refuse": {
+        "max_flip_rate_ablated": 0.0,
+        "max_flip_rate_quant": 0.0
+      }
+    }
+  },
+  "injected": {
+    "margin_mean": 0.3,
+    "prompts": 300,
+    "quant_sigma": 0.1,
+    "replicates": 400,
+    "slope": 1.0,
+    "strength_step": 0.01
+  },
+  "label": "MOCK ablation-vs-quantisation flip-rate floor (stub responders)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope quantconfound --seed 7 --out results/876-quantconfound-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-29T08:40:43Z",
+    "wall_s": 0.368
+  },
+  "schema": "refusalscope.quantconfound/1"
+}
