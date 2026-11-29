@@ -330,6 +330,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import detectorgap
 
         return detectorgap.main(args_list[1:])
+    if args_list[:1] == ["cachemix"]:
+        from . import cachemix
+
+        return cachemix.main(args_list[1:])
     if args_list[:1] == ["templatefloor"]:
         from . import templatefloor
 

@@ -291,3 +291,11 @@ Hypothesis: with seed 7, 300 synthetic prompts with margins drawn N(0.3,1), dete
 Metric: /templatefloor/shift_for_3x_batch_floor (expected between 0.14 and 0.20; analytic value about 0.165; batch-only flip rate about 0.021).
 
 Falsifier: shift outside 0.14-0.20, or any constant stub reporting a nonzero flip rate or a non-null shift.
+
+## 2026-11-29T06:43:50Z 862-cachemix-flip-floor-stub proposal:d79d781567565ad040fc28a06fbf4cbe1cc0223089cb37b707b8e14a9ffcbe1d
+
+Hypothesis: with seed 7, 300 synthetic prompts with margins drawn N(0.3,1), deterministic labels (refused when margin plus noise exceeds 0), batch-slot noise N(0,0.05) independently added per arm, a cache arm in which a random share h of prompts (grid 0.01 to 1.00 step 0.01) is shifted by -0.3 and 400 simulated studies per grid point, the smallest h at which the mean cache-arm label flip rate versus the no-cache arm is at least 3 times the mean batch-only flip rate lies between 0.40 and 0.60; always-refuse and always-comply stubs report zero flips in both and a null share.
+
+Metric: /cachemix/hit_share_for_3x_batch_floor (expected between 0.40 and 0.60; analytic value about 0.49; batch-only flip rate about 0.021).
+
+Falsifier: hit share outside 0.40-0.60, or any constant stub reporting a nonzero flip rate or a non-null share.
