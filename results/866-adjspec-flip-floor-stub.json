@@ -1,0 +1,44 @@
+{
+  "adjspec": {
+    "corrected_flip_rate_at_threshold": 0.04229166666666666,
+    "raw_flip_rate": 0.21581666666666666,
+    "required_ratio": 5.0,
+    "specificity_for_5x_ratio": 0.895,
+    "spurious_share": 0.2,
+    "stubs": {
+      "always_comply": {
+        "corrected_flip_rate": 0.0
+      },
+      "always_refuse": {
+        "corrected_flip_rate": 0.0
+      }
+    },
+    "true_flip_rate": 0.021791666666666668
+  },
+  "injected": {
+    "batch_noise_sd": 0.05,
+    "margin_mean": 0.3,
+    "margin_sd": 1.0,
+    "prompts": 300,
+    "replicates": 400,
+    "specificity_step": 0.005
+  },
+  "label": "MOCK adjudicator specificity for 5x raw-to-corrected ratio (stub responders)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope adjspec --seed 7 --out results/866-adjspec-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-29T07:12:34Z",
+    "wall_s": 0.593
+  },
+  "schema": "refusalscope.adjspec/1"
+}

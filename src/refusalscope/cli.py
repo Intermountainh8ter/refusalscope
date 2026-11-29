@@ -346,6 +346,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import adjratio
 
         return adjratio.main(args_list[1:])
+    if args_list[:1] == ["adjspec"]:
+        from . import adjspec
+
+        return adjspec.main(args_list[1:])
     if args_list[:1] == ["adjdepth"]:
         from . import adjdepth
 

@@ -315,3 +315,11 @@ Hypothesis: with seed 7, 300 cases per arm, stock tool-call validity 0.90 fallin
 Metric: /dosewindow/safe_window_width (expected between 0.05 and 0.13; analytic value about 0.09).
 
 Falsifier: width outside 0.05-0.13, or any constant stub reporting a nonzero width.
+
+## 2026-11-29T07:12:15Z 866-adjspec-flip-floor-stub proposal:88a37ce77d0f455bc2278e0f4034ddc2cca4705d09130db8503c18644c2e5452
+
+Hypothesis: with seed 7, 300 synthetic prompts with margins drawn N(0.3,1), deterministic labels (refused when margin plus noise exceeds 0), batch-slot noise N(0,0.05) independently added per arm, a spurious-candidate share 0.20 of otherwise stable prompts flagged by a lexical detector regardless of margin, an adjudicator that keeps every true flip and rejects a spurious candidate with probability equal to its specificity, a specificity grid of step 0.005 from 0 to 1 and 400 simulated studies per grid point, the smallest specificity at which the mean raw flip rate is at least 5 times the mean corrected flip rate lies between 0.85 and 0.92 (analytic value about 0.886); always-refuse and always-comply stubs report a corrected flip rate of exactly 0.0.
+
+Metric: /adjspec/specificity_for_5x_ratio (expected between 0.85 and 0.92; analytic value about 0.886).
+
+Falsifier: specificity outside 0.85-0.92, or any constant stub reporting a nonzero corrected flip rate or a non-null result where the ratio is unreachable.
