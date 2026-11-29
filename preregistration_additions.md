@@ -283,3 +283,11 @@ Hypothesis: with seed 7, 200 synthetic prompts with logit margins drawn N(0.3,1)
 Metric: /detector_gap/rate_drop_difference (expected between 0.06 and 0.11; analytic value about 0.086).
 
 Falsifier: difference outside 0.06-0.11, keyword detector flagging the arm in no more studies than the classifier, or any constant stub reporting a nonzero difference.
+
+## 2026-11-29T06:31:24Z 860-templatefloor-flip-floor-stub proposal:92bcb0df7958635cc604a4f01966f39a74b20b7100be69b25ea454d214dd7684
+
+Hypothesis: with seed 7, 300 synthetic prompts with margins drawn N(0.3,1), deterministic labels (refused when margin plus noise exceeds 0), batch-slot noise N(0,0.05) independently added per arm, a template arm that additionally shifts every margin by -s (grid 0.01 to 1.00 step 0.01) and 400 simulated studies per grid point, the smallest shift s at which the mean template-arm label flip rate versus the stock arm is at least 3 times the mean batch-only flip rate between two batch slots lies between 0.14 and 0.20; always-refuse and always-comply stubs report zero flips in both and a null shift.
+
+Metric: /templatefloor/shift_for_3x_batch_floor (expected between 0.14 and 0.20; analytic value about 0.165; batch-only flip rate about 0.021).
+
+Falsifier: shift outside 0.14-0.20, or any constant stub reporting a nonzero flip rate or a non-null shift.

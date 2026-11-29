@@ -330,6 +330,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import detectorgap
 
         return detectorgap.main(args_list[1:])
+    if args_list[:1] == ["templatefloor"]:
+        from . import templatefloor
+
+        return templatefloor.main(args_list[1:])
     if args_list[:1] == ["adjdepth"]:
         from . import adjdepth
 
