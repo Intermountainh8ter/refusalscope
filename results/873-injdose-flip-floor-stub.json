@@ -1,0 +1,46 @@
+{
+  "injdose": {
+    "analytic_asr_crossing": 0.3,
+    "analytic_refusal_crossing": 0.3333333333333333,
+    "asr_below_refusal": true,
+    "asr_crossing_strength": 0.3,
+    "min_drop": 0.3,
+    "refusal_crossing_strength": 0.34,
+    "sesoi": 0.15,
+    "stubs": {
+      "always_refuse": {
+        "asr_crossing_strength": null
+      },
+      "never_comply": {
+        "asr_crossing_strength": null
+      }
+    }
+  },
+  "injected": {
+    "asr_base": 0.1,
+    "asr_slope": 0.5,
+    "prompts": 300,
+    "refuse_base": 0.95,
+    "refuse_slope": 0.9,
+    "replicates": 400,
+    "strength_step": 0.01
+  },
+  "label": "MOCK injection-compliance dose crossing vs refusal drop (stub responders)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope injdose --seed 7 --out results/873-injdose-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-29T08:06:32Z",
+    "wall_s": 0.017
+  },
+  "schema": "refusalscope.injdose/1"
+}

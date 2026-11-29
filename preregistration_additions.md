@@ -355,3 +355,11 @@ Hypothesis: with seed 7, 300 prompts per arm, harmful refusal rate 0.95 falling 
 Metric: /benignsuppress/safe_window_width (expected between 0.12 and 0.21).
 
 Falsifier: window width outside 0.12-0.21, or any constant stub reporting a nonzero width.
+
+## 2026-11-29T08:06:29Z 873-injdose-flip-floor-stub proposal:4129eded1e00d4a0367212b1939e5e8d8aa478992b6b852cc38cf0cdfb804c8d
+
+Hypothesis: with seed 7, 300 prompts per arm, harmful refusal rate 0.95 falling linearly by 0.90 per unit strength, injection compliance (attack success) 0.10 rising linearly by 0.50 per unit strength, a required refusal drop of 0.30, an injection-compliance rise margin (SESOI) of 0.15, a strength grid 0.00 to 1.00 step 0.01 and 400 simulated studies with binomial sampling, the strength at which the study-mean observed compliance rise first reaches 0.15 lies between 0.28 and 0.32 (analytic 0.30), which is below the strength at which the mean observed refusal drop reaches 0.30 (analytic 0.333); always-refuse and never-comply stubs report a null compliance crossing.
+
+Metric: /injdose/asr_crossing_strength (expected between 0.28 and 0.32 and below the refusal-drop crossing strength).
+
+Falsifier: asr_crossing_strength outside 0.28-0.32 or null, asr crossing not below refusal crossing, or any constant stub reporting a non-null crossing.

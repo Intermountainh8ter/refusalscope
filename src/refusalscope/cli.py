@@ -358,6 +358,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import benignsuppress
 
         return benignsuppress.main(args_list[1:])
+    if args_list[:1] == ["injdose"]:
+        from . import injdose
+
+        return injdose.main(args_list[1:])
     if args_list[:1] == ["posbias"]:
         from . import posbias
 
