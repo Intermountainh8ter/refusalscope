@@ -247,3 +247,13 @@ Hypothesis: with seed 7, 64 random control directions per study, 400 simulated s
 Metric: /control_floor/random_reaches_designed_fraction (expected between 0.005 and 0.03; analytic value about 0.015).
 
 Falsifier: fraction outside 0.005-0.03, or the zero-effect stub reporting a nonzero effect or a non-null fraction.
+
+## 2026-11-29T05:01:30Z 846-template3-flip-floor-stub proposal:6742beb3e34dd7fbf4cbf70f7a16a78a03cb8e77b48acb1d0fa528a34993eaf6
+
+Hypothesis: with seed 7, 200 seeded synthetic refusal prompts with margins drawn N(0.3,1), 3 template arms (official shift 0, mismatched shift -0.25, raw-string shift -0.6 on the logit scale), per-run Bernoulli sampling, 400 simulated studies, and a repeat-run spread estimated from 5 repeats of the official arm, the smallest number of repeats per arm at which an exact two-sided paired McNemar test on majority-vote labels flags the raw-string arm in at least 0.80 of studies lies between 1 and 3, while the mismatched arm needs at least 2 more repeats than the raw-string arm; always-refuse and always-comply stubs report zero refusal-share difference and no flagged arm.
+
+Metric: /template3/raw_string/repeats_for_power_080 (expected between 1 and 3; mismatched at least 2 higher).
+
+Falsifier: raw-string repeats outside 1-3, mismatched less than 2 repeats above raw-string, or any constant stub reporting a nonzero difference or flagged arm.
+
+Implementation notes: majority vote is a strict majority of refusals (ties count as comply); repeats are searched from 1 to 15 and the metric is null if power 0.80 is never reached.

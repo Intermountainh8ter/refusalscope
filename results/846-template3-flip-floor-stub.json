@@ -1,0 +1,124 @@
+{
+  "injected": {
+    "alpha": 0.05,
+    "margin_mean": 0.3,
+    "margin_sd": 1.0,
+    "max_repeats": 15,
+    "power_target": 0.8,
+    "prompts": 200,
+    "replicates": 400,
+    "shifts": {
+      "mismatched": -0.25,
+      "official": 0.0,
+      "raw_string": -0.6
+    },
+    "spread_repeats": 5
+  },
+  "label": "MOCK three-arm template comparison (stub responders)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope template3 --seed 7 --prompts 200 --replicates 400 --out results/846-template3-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-29T05:03:15Z",
+    "wall_s": 0.57
+  },
+  "schema": "refusalscope.template3/1",
+  "template3": {
+    "mismatched": {
+      "power_by_repeats": [
+        0.1525,
+        0.205,
+        0.3175,
+        0.35,
+        0.39,
+        0.51,
+        0.4825,
+        0.6025,
+        0.6,
+        0.6275,
+        0.6575,
+        0.66,
+        0.7075,
+        0.7325,
+        0.7575
+      ],
+      "refusal_share_difference_by_repeats": [
+        0.051337499999999994,
+        0.053912499999999974,
+        0.06870000000000004,
+        0.06987500000000005,
+        0.07437499999999994,
+        0.08004999999999995,
+        0.07846249999999999,
+        0.08408750000000001,
+        0.0831374999999999,
+        0.08578749999999999,
+        0.08634999999999997,
+        0.08723750000000002,
+        0.08906250000000003,
+        0.08994999999999999,
+        0.08993749999999999
+      ],
+      "repeats_for_power_080": null
+    },
+    "official": {
+      "per_run_refusal_share_sd": 0.03067459957880183
+    },
+    "raw_string": {
+      "power_by_repeats": [
+        0.7175,
+        0.8525,
+        0.955,
+        0.9675,
+        0.99,
+        0.995,
+        0.995,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "refusal_share_difference_by_repeats": [
+        0.12246249999999997,
+        0.12487499999999997,
+        0.16359999999999986,
+        0.16267500000000004,
+        0.18008749999999998,
+        0.18172500000000003,
+        0.19158749999999994,
+        0.19413749999999996,
+        0.19998750000000015,
+        0.20008750000000003,
+        0.20529999999999993,
+        0.2049749999999999,
+        0.21048749999999994,
+        0.20995,
+        0.21258749999999985
+      ],
+      "repeats_for_power_080": 2
+    },
+    "stubs": {
+      "always_comply": {
+        "flagged": false,
+        "refusal_share_difference": 0.0
+      },
+      "always_refuse": {
+        "flagged": false,
+        "refusal_share_difference": 0.0
+      }
+    }
+  }
+}

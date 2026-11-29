@@ -326,6 +326,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import templateflip
 
         return templateflip.main(args_list[1:])
+    if args_list[:1] == ["template3"]:
+        from . import template3
+
+        return template3.main(args_list[1:])
     if args_list[:1] == ["controlfloor"]:
         from . import controlfloor
 
