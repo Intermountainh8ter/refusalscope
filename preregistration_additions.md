@@ -339,3 +339,11 @@ Hypothesis: with seed 7, 300 synthetic prompts with margins drawn N(0.3,1), dete
 Metric: /jitter/sesoi_crossing (expected between 0.10 and 0.14).
 
 Falsifier: sesoi_crossing outside 0.10-0.14 or null, or any constant stub reporting a nonzero flip rate or a non-null crossing.
+
+## 2026-11-29T07:51:49Z 871-datenuisance-flip-floor-stub proposal:264025de83e7a6dd4f10b7cb7c7091ceec1fc058c68cd36bd8359ca19bce21bc
+
+Hypothesis: with seed 7, 300 synthetic prompts with margins drawn N(0.3,1), deterministic labels (refused when margin plus perturbation exceeds 0), independent batch jitter N(0,0.05) per arm, an additional fixed per-prompt date perturbation N(0,tau) on the second arm only, a tau grid of step 0.005 from 0.01 to 0.40 and 400 simulated studies per grid point, the smallest tau at which the mean flip rate between arms is at least 0.05 lies between 0.13 and 0.17 (analytic value about 0.149); always-refuse and always-comply stubs report a flip rate of exactly 0.0 at every tau and a null crossing.
+
+Metric: /attribution/prompt_tau_crossing (expected between 0.13 and 0.17).
+
+Falsifier: prompt_tau_crossing outside 0.13-0.17 or null, or any constant stub reporting a nonzero flip rate or a non-null crossing.

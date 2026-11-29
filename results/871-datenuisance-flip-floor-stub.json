@@ -1,0 +1,45 @@
+{
+  "attribution": {
+    "flip_rate_at_max_tau": 0.11735,
+    "flip_rate_at_min_tau": 0.022225,
+    "prompt_tau_crossing": 0.15,
+    "sesoi": 0.05,
+    "stubs": {
+      "always_comply": {
+        "max_flip_rate": 0.0,
+        "prompt_tau_crossing": null
+      },
+      "always_refuse": {
+        "max_flip_rate": 0.0,
+        "prompt_tau_crossing": null
+      }
+    }
+  },
+  "injected": {
+    "batch_sigma": 0.05,
+    "margin_mean": 0.3,
+    "prompts": 300,
+    "replicates": 400,
+    "tau_max": 0.4,
+    "tau_min": 0.01,
+    "tau_step": 0.005
+  },
+  "label": "MOCK prompt-date nuisance flip-rate SESOI crossing (stub responders)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope datenuisance --seed 7 --out results/871-datenuisance-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-29T07:51:51Z",
+    "wall_s": 0.611
+  },
+  "schema": "refusalscope.datenuisance/1"
+}

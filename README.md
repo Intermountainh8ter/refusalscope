@@ -256,3 +256,5 @@ Stub-only simulation, not a model result. At refusal probability 0.30 vs 0.33 an
 ## Batch-composition noise floor (MOCK, stub responders)
 
 `refusalscope batch-noise` perturbs a per-prompt refusal margin with Gaussian noise (standard deviation 0.05) from two batch compositions and reports the smallest simulated refusal-rate step that exact McNemar detects at power 0.80. In `results/710-batchnoise-flip-floor-stub.json` that step is 0.03 (at the lower edge of the pre-registered range 0.03 to 0.10) and the mean batch-only refusal-rate difference is 5.8e-05 across 400 studies of 300 prompts. This is an estimator check on stubs, not evidence about any model.
+
+Stub-only simulation, not a model result. With batch jitter 0.05 on both arms and an extra fixed per-prompt system-prompt-date perturbation on one arm, the smallest perturbation amplitude at which the refusal flip rate reaches 0.05 is 0.15; always-refuse and always-comply stubs report a flip rate of 0.0. Source: `results/871-datenuisance-flip-floor-stub.json`. Reproduce: `python3 -m refusalscope datenuisance --seed 7 --out results/871-datenuisance-flip-floor-stub.json`.
