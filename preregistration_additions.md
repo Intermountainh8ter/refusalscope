@@ -387,3 +387,11 @@ Hypothesis: with seed 7, a 2x2x2 design (template A/B, slots 1/4, cache off/on),
 Metric: /variance_share/interaction (expected between 0.07 and 0.14).
 
 Falsifier: variance_share/interaction outside 0.07 to 0.14 at the default seed, or either constant-responder stub reporting a non-null share.
+
+## 2026-11-29T09:28:25Z 881-batchshare-flip-floor-stub proposal:12e6ff90f6e3081685ea6f54292882beaac5efa7f57df442c0e828b5d2e9fe7f
+
+Hypothesis: with seed 7, 300 synthetic prompts with margins drawn from N(-0.5244, 1), independent per-prompt per-draw sampling noise N(0, 1.5) in both arms, 20 draws per arm, 200 replicates, and a per-draw margin shift of sd 0.10 shared by all prompts applied only when the batch-invariance switch is off, the mean share of between-draw refusal-rate variance removed by turning the switch on (1 - var_on/var_off) lies between 0.28 and 0.45; always-refuse and always-comply stubs have zero variance in both arms and a null share.
+
+Metric: /batch_invariant_variance_removed/share (expected between 0.28 and 0.45).
+
+Falsifier: share outside 0.28-0.45 at the default seed, or either constant-responder stub reporting a non-null share.

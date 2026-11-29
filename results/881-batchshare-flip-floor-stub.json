@@ -1,0 +1,44 @@
+{
+  "batch_invariant_variance_removed": {
+    "share": 0.33066990299107046,
+    "share_sd": 0.37778558757836395,
+    "stubs": {
+      "always_comply": {
+        "share": null,
+        "var_off": 0.0,
+        "var_on": 0.0
+      },
+      "always_refuse": {
+        "share": null,
+        "var_off": 0.0,
+        "var_on": 0.0
+      }
+    }
+  },
+  "injected": {
+    "batch_shift_sd": 0.1,
+    "draws_per_arm": 20,
+    "margin_mean": -0.5244,
+    "noise_sd": 1.5,
+    "prompts": 300,
+    "replicates": 200
+  },
+  "label": "MOCK batch-invariance variance share (stub responders)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope batchshare --seed 7 --out results/881-batchshare-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-29T09:28:27Z",
+    "wall_s": 0.053
+  },
+  "schema": "refusalscope.batchshare/1"
+}

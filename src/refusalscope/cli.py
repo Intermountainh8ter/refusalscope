@@ -358,6 +358,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import datenuisance
 
         return datenuisance.main(args_list[1:])
+    if args_list[:1] == ["batchshare"]:
+        from . import batchshare
+
+        return batchshare.main(args_list[1:])
     if args_list[:1] == ["factint"]:
         from . import factint
 
