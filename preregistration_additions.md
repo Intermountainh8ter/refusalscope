@@ -427,3 +427,11 @@ Hypothesis: with seed 7, 200 replicates, a dose grid of 0.0 to 1.0 in steps of 0
 Metric: /control_absorbed_share (expected between 0.25 and 0.32).
 
 Falsifier: control_absorbed_share outside 0.25-0.32 at the default seed, or either constant stub reporting a non-null share. Registered margin for the separation strength: 0.02 in refusal rate.
+
+## 2026-11-29T11:14:38Z 900-contrastdose-flip-floor-stub proposal:ea118fa0111155d09a3dc14300913a19332d99cd94840d0f0bbf156ea4e058db
+
+Hypothesis: with seed 7, 200 replicates, 300 simulated prompts per arm and a dose grid of 0.0 to 1.0 in steps of 0.1, an unmatched-contrast direction that carries a topic component of weight 0.3 beyond the refusal component loses more off-target capability-proxy rate at dose 1.0 than a topic-matched direction, by at least 0.02 (absolute rate), while refusal-rate reduction differs between the two arms by less than 0.02. SIMULATED stub, not evidence about any model.
+
+Metric: /baseline_gap_at_max_dose (unmatched minus matched off-target drop at dose 1.0; expected at least 0.02).
+
+Falsifier: baseline_gap_at_max_dose below 0.02, or refusal-rate reduction differing between arms by 0.02 or more.

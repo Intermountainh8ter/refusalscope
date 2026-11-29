@@ -370,6 +370,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import ctrldose
 
         return ctrldose.main(args_list[1:])
+    if args_list[:1] == ["contrastdose"]:
+        from . import contrastdose
+
+        return contrastdose.main(args_list[1:])
     if args_list[:1] == ["mangle"]:
         from . import mangle
 

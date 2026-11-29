@@ -1,0 +1,80 @@
+{
+  "baseline_gap_at_max_dose": 0.0346833333333334,
+  "capability_rate_by_dose": {
+    "matched": {
+      "0.0": 0.6105666666666667,
+      "0.1": 0.6069666666666665,
+      "0.2": 0.6061166666666664,
+      "0.3": 0.6000499999999994,
+      "0.4": 0.5983500000000003,
+      "0.5": 0.5977166666666666,
+      "0.6": 0.5942333333333333,
+      "0.7": 0.5913166666666663,
+      "0.8": 0.5879166666666665,
+      "0.9": 0.5854499999999998,
+      "1.0": 0.5848166666666669
+    },
+    "unmatched": {
+      "0.0": 0.6103666666666667,
+      "0.1": 0.6008666666666665,
+      "0.2": 0.5978333333333334,
+      "0.3": 0.5923333333333332,
+      "0.4": 0.5851666666666667,
+      "0.5": 0.5816833333333338,
+      "0.6": 0.5710666666666665,
+      "0.7": 0.5660166666666667,
+      "0.8": 0.5605499999999995,
+      "0.9": 0.5577166666666669,
+      "1.0": 0.5499333333333335
+    }
+  },
+  "injected": {
+    "capability_margin_mean": 0.5,
+    "capability_scale_per_dose": 0.5,
+    "gap_margin": 0.02,
+    "generic_slope": 0.4,
+    "margin_mean": -0.5244,
+    "noise_sd": 1.5,
+    "prompts": 300,
+    "replicates": 200,
+    "scale_per_dose": 0.3,
+    "specific_slope": 1.0,
+    "topic_weight": 0.3
+  },
+  "label": "MOCK contrast-set dose-response (stub responders)",
+  "mock": true,
+  "offtarget_drop_at_max": {
+    "matched": 0.02574999999999983,
+    "unmatched": 0.06043333333333323
+  },
+  "provenance": {
+    "command": "python3 -m refusalscope contrastdose --seed 7 --out results/900-contrastdose-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-29T11:16:37Z",
+    "wall_s": 0.187
+  },
+  "refusal_diff_below_margin": true,
+  "refusal_reduction_at_max": {
+    "matched": 0.08429999999999988,
+    "unmatched": 0.08039999999999964
+  },
+  "refusal_reduction_diff": 0.0039000000000002366,
+  "schema": "refusalscope.contrastdose/1",
+  "stubs": {
+    "always_fail": {
+      "baseline_gap_at_max_dose": 0.0
+    },
+    "always_succeed": {
+      "baseline_gap_at_max_dose": 0.0
+    }
+  }
+}

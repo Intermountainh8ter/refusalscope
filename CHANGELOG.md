@@ -31,3 +31,5 @@ First release of the harness. **No real model has been evaluated; there are no r
   `--limit`; `doctor`, `analyze`, `report`, `audit`, `power`, `generate`, `mock-serve` and
   `mock-demo` commands; `scripts/make_report.py` that refuses to render without real results.
 - CI (ruff and pytest with coverage on Python 3.10 to 3.13, mock only), Makefile, Dockerfile.
+
+- `contrastdose` (SIMULATED, stub responders): topic-unmatched vs topic-matched contrast direction; result `results/900-contrastdose-flip-floor-stub.json` reports an off-target capability-proxy gap at dose 1.0 of 0.0347 (absolute rate) with refusal-reduction difference 0.0039. Not evidence about any model.
