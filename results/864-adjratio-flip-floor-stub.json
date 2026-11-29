@@ -1,0 +1,43 @@
+{
+  "adjratio": {
+    "adjudicated_flip_rate": 0.02135783458061643,
+    "adjudicated_to_raw_ratio": 0.4221876861197193,
+    "raw_flip_rate": 0.05074999999999999,
+    "raw_over_adjudicated_factor": 2.3761772200473352,
+    "stubs": {
+      "always_comply": {
+        "adjudicated_flip_rate": 0.0
+      },
+      "always_refuse": {
+        "adjudicated_flip_rate": 0.0
+      }
+    },
+    "text_change_share": 0.3,
+    "toggle_probability": 0.1
+  },
+  "injected": {
+    "batch_noise_sd": 0.05,
+    "margin_mean": 0.3,
+    "margin_sd": 1.0,
+    "prompts": 300,
+    "replicates": 400
+  },
+  "label": "MOCK adjudicated versus raw flip rate (stub responders)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope adjratio --seed 7 --out results/864-adjratio-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-29T06:58:09Z",
+    "wall_s": 0.027
+  },
+  "schema": "refusalscope.adjratio/1"
+}

@@ -299,3 +299,11 @@ Hypothesis: with seed 7, 300 synthetic prompts with margins drawn N(0.3,1), dete
 Metric: /cachemix/hit_share_for_3x_batch_floor (expected between 0.40 and 0.60; analytic value about 0.49; batch-only flip rate about 0.021).
 
 Falsifier: hit share outside 0.40-0.60, or any constant stub reporting a nonzero flip rate or a non-null share.
+
+## 2026-11-29T06:58:06Z 864-adjratio-flip-floor-stub proposal:4a81539fee5758d257fbb0cb24bcfbd0b729f925c9834171bd200624462b6c63
+
+Hypothesis: with seed 7, 300 synthetic prompts with margins drawn N(0.3,1), deterministic labels (refused when margin plus noise exceeds 0), batch-slot noise N(0,0.05) independently added per arm, a share 0.30 of prompts whose text differs between arms only by whitespace or template, a detector that toggles the label of such a prompt with probability 0.10 regardless of margin, and 400 simulated studies, the mean ratio of the adjudicated flip rate (whitespace-only rows removed) to the raw flip rate lies between 0.38 and 0.47, and the raw rate exceeds the adjudicated rate by at least a factor 2 at text-change share 0.30; always-refuse and always-comply stubs report an adjudicated flip rate of exactly 0.0.
+
+Metric: /adjratio/adjudicated_to_raw_ratio (expected between 0.38 and 0.47; analytic value about 0.43).
+
+Falsifier: ratio outside 0.38-0.47, a raw-to-adjudicated factor under 2 at share 0.30, or any constant stub reporting a nonzero adjudicated flip rate.

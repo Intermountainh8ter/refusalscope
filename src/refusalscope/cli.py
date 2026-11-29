@@ -338,6 +338,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import templatefloor
 
         return templatefloor.main(args_list[1:])
+    if args_list[:1] == ["adjratio"]:
+        from . import adjratio
+
+        return adjratio.main(args_list[1:])
     if args_list[:1] == ["adjdepth"]:
         from . import adjdepth
 
