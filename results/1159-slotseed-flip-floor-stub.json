@@ -1,0 +1,45 @@
+{
+  "injected": {
+    "alpha": 0.05,
+    "grid_step": 50,
+    "grid_steps": 500,
+    "replicates": 200,
+    "seed_flip_probability": 0.02,
+    "slot_extra_flip_probability": 0.005
+  },
+  "label": "MOCK slot-vs-seed flip floor (stub responders)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope slotseed --seed 7 --out results/1159-slotseed-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-30T12:26:49Z",
+    "wall_s": 0.03
+  },
+  "schema": "refusalscope.slotseed/1",
+  "slot_vs_seed": {
+    "analytic_prompts_for_power_0_8": 13808.922747272609,
+    "min_prompts_for_power_0_8": 12750,
+    "null_false_positive_rate_at_1000": 0.05,
+    "power_at_1000_prompts": 0.14,
+    "power_at_25000_prompts": 0.985
+  },
+  "stubs": {
+    "always_comply": {
+      "flips": 0,
+      "min_prompts_for_power_0_8": null
+    },
+    "always_refuse": {
+      "flips": 0,
+      "min_prompts_for_power_0_8": null
+    }
+  }
+}

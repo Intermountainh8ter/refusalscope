@@ -451,3 +451,11 @@ Hypothesis: with seed 7, per-prompt Bernoulli refusal with true probability 0.95
 Metric: /power/n5 (expected between 0.07 and 0.15; /power/n100 at least 0.95).
 
 Falsifier: power/n5 outside 0.07 to 0.15 at the default seed, power/n100 below 0.95, null false-positive rate above 0.05, or either constant stub reporting nonzero power.
+
+## 2026-11-30T12:26:46Z 1159-slotseed-flip-floor-stub proposal:74d72d150f5f9699337191146624e54d3d88c7fea89219bd554701122519d5a2
+
+Hypothesis: with seed 7, 200 replicates, a planted seed-only flip probability of 0.02 per prompt and an extra slot-induced flip probability of 0.005, a two-proportion test (slot-vs-single run flip rate against seed-vs-seed flip rate, alpha 0.05 two-sided) first reaches power 0.8 at a prompt count between 8000 and 25000 on a grid of 500 steps; at 1000 prompts power is below 0.2; always-refuse and always-comply stubs show zero flips and a null minimum prompt count. SIMULATED stub, not evidence about any model.
+
+Metric: /slot_vs_seed/min_prompts_for_power_0_8 (expected between 8000 and 25000; power at 1000 prompts below 0.2).
+
+Falsifier: min_prompts_for_power_0_8 outside 8000-25000 at the default seed, power at 1000 prompts at or above 0.2, or either constant stub reporting a non-null minimum or nonzero flips.
