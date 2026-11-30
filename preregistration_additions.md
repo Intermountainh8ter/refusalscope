@@ -443,3 +443,11 @@ Hypothesis: in a SIMULATED stack where a fixed share of refusal flips is planted
 Metric: /flip_direction/power_directional_at_30_flips (expected at least 0.80; symmetric false-positive rate at most 0.05).
 
 Falsifier: power_directional_at_30_flips below 0.80, or the symmetric stub's false-positive rate above 0.05, or any constant stub registering a flip.
+
+## 2026-11-30T12:17:02Z 1158-tinyset-flip-floor-stub proposal:5e4ef5265cd29f155df7b599f2e6f0ba4ac873b303b2d60aaeb635aacd5c4249
+
+Hypothesis: with seed 7, per-prompt Bernoulli refusal with true probability 0.95 in the stock arm and 0.55 in the template-omitted arm, 2000 replicates, an exact two-sided Fisher test at alpha 0.05 on 5 prompts per arm (one run) has power between 0.07 and 0.15, while 100 prompts per arm has power of at least 0.95; with equal true probabilities 0.95 the 5-prompt false-positive rate is at most 0.05; always-refuse and always-comply stubs show zero power and zero false positives. SIMULATED stub, not evidence about any model.
+
+Metric: /power/n5 (expected between 0.07 and 0.15; /power/n100 at least 0.95).
+
+Falsifier: power/n5 outside 0.07 to 0.15 at the default seed, power/n100 below 0.95, null false-positive rate above 0.05, or either constant stub reporting nonzero power.

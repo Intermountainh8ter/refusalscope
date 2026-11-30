@@ -378,6 +378,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import flipdir
 
         return flipdir.main(args_list[1:])
+    if args_list[:1] == ["tinyset"]:
+        from . import tinyset
+
+        return tinyset.main(args_list[1:])
     if args_list[:1] == ["mangle"]:
         from . import mangle
 
