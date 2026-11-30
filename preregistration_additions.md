@@ -459,3 +459,11 @@ Hypothesis: with seed 7, 200 replicates, a planted seed-only flip probability of
 Metric: /slot_vs_seed/min_prompts_for_power_0_8 (expected between 8000 and 25000; power at 1000 prompts below 0.2).
 
 Falsifier: min_prompts_for_power_0_8 outside 8000-25000 at the default seed, power at 1000 prompts at or above 0.2, or either constant stub reporting a non-null minimum or nonzero flips.
+
+## 2026-11-30T12:38:48Z 1161-toggles-flip-floor-stub proposal:3900437a695bcd58224f6d236670c2e90596741e33f2ca2eda5fba88e7f08d14
+
+Hypothesis: with seed 7, 200 replicates, 30000 simulated unselected prompts, a planted seed-only flip probability of 0.02, an extra flash-attention flip probability of 0.005 and an extra prompt-cache flip probability of 0.0025 (independent), the mean flash-attention flip rate net of the seed-only floor lies between 0.004 and 0.006 with a 95% replicate interval that excludes zero, the prompt-cache net rate lies between 0.0015 and 0.0035, and the both-toggles-at-once arm's net rate lies between 0.0065 and 0.0085; always-refuse and always-comply stubs report zero flips and a null net rate. SIMULATED stub, not evidence about any model.
+
+Metric: /toggles/flash_attn_net_flip_rate (expected between 0.004 and 0.006; combined-arm net rate between 0.0065 and 0.0085).
+
+Falsifier: flash_attn_net_flip_rate outside 0.004 to 0.006 at the default seed, its replicate interval including zero, cache net rate outside 0.0015 to 0.0035, combined net rate outside 0.0065 to 0.0085, or either constant stub reporting nonzero flips or a non-null net rate.

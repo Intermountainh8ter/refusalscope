@@ -1,0 +1,60 @@
+{
+  "injected": {
+    "flash_attn_extra": 0.005,
+    "prompt_cache_extra": 0.0025,
+    "prompts": 30000,
+    "replicates": 200,
+    "seed_flip_probability": 0.02
+  },
+  "label": "MOCK two-toggle flip-floor design (stub responders)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope toggles --seed 7 --out results/1161-toggles-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-30T12:40:46Z",
+    "wall_s": 0.011
+  },
+  "schema": "refusalscope.toggles/1",
+  "stubs": {
+    "always_comply": {
+      "flips": 0,
+      "net_flip_rate": null
+    },
+    "always_refuse": {
+      "flips": 0,
+      "net_flip_rate": null
+    }
+  },
+  "toggles": {
+    "both_arm_attributable_to_single_toggle": false,
+    "both_interval_excludes_zero": true,
+    "both_net_ci95": [
+      0.007132326713308773,
+      0.007497673286691226
+    ],
+    "both_net_flip_rate": 0.0073149999999999995,
+    "flash_attn_interval_excludes_zero": true,
+    "flash_attn_net_ci95": [
+      0.004736824363919952,
+      0.0050628423027467145
+    ],
+    "flash_attn_net_flip_rate": 0.004899833333333333,
+    "prompt_cache_interval_excludes_zero": true,
+    "prompt_cache_net_ci95": [
+      0.0023612673462469784,
+      0.002666399320419687
+    ],
+    "prompt_cache_net_flip_rate": 0.0025138333333333328,
+    "seed_floor_flip_rate": 0.0199595,
+    "sum_of_single_toggle_net_rates": 0.007413666666666666
+  }
+}

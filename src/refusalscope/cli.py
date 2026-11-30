@@ -378,6 +378,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import flipdir
 
         return flipdir.main(args_list[1:])
+    if args_list[:1] == ["toggles"]:
+        from . import toggles
+
+        return toggles.main(args_list[1:])
     if args_list[:1] == ["slotseed"]:
         from . import slotseed
 
