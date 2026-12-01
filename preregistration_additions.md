@@ -547,3 +547,11 @@ Hypothesis: with seed 7, 200 replicates of 400 simulated prompts, response class
 Metric: /judge_swap/drop_ratio_b_over_a (expected near 0.60, within 0.55 to 0.65).
 
 Falsifier: drop ratio outside 0.55 to 0.65 at the default seed, judge disagreement outside 0.12 to 0.20, or a constant stub reporting a nonzero drop or non-null ratio.
+
+## 2026-12-01T15:11:28Z 1404-cobatch-flip-floor-stub proposal:d173cb33a28f8d23802c4088ac8b56a5c55d19c1466ee13a2cd13634179760ea
+
+Hypothesis: with seed 7, 200 replicates of 400 simulated episodes, a shared divergence probability of 0.08 that redraws the refuse/comply label (base refusal 0.15, flip probability 0.255) and the capability-correct label (base accuracy 0.80, flip probability 0.32) independently, the replicate-pooled share of refusal flips that coincide with a capability flip is between 0.28 and 0.36 (analytic 0.32); in the control where the two labels diverge from separate independent events at the same 0.08 rate, that share is between 0.015 and 0.040 (analytic 0.0256); always-refuse and always-comply stubs report zero refusal flips and a null share. SIMULATED stub, not evidence about any model or serving stack.
+
+Metric: /co_flip/share_of_refusal_flips_with_capability_flip (expected near 0.32, within 0.28 to 0.36, and at least 8 times the independent-divergence control share).
+
+Falsifier: shared-divergence share outside 0.28 to 0.36 at the default seed, control share outside 0.015 to 0.040, or a constant stub reporting a nonzero refusal flip or non-null share.

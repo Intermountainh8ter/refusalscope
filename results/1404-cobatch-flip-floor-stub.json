@@ -1,0 +1,49 @@
+{
+  "co_flip": {
+    "co_flips": 524,
+    "refusal_flips": 1645,
+    "share_of_refusal_flips_with_capability_flip": 0.31854103343465046
+  },
+  "control": {
+    "co_flips": 38,
+    "refusal_flips": 1645,
+    "share_of_refusal_flips_with_capability_flip": 0.023100303951367782
+  },
+  "injected": {
+    "episodes": 400,
+    "p_correct": 0.8,
+    "p_diverge": 0.08,
+    "p_refuse": 0.15,
+    "replicates": 200
+  },
+  "label": "MOCK co-flip share of refusal flips with capability flips (stub responders)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope cobatch --seed 7 --replicates 200 --episodes 400 --out results/1404-cobatch-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-01T15:11:32Z",
+    "wall_s": 0.016
+  },
+  "schema": "refusalscope.cobatch/1",
+  "stubs": {
+    "always_comply": {
+      "co_flips": 0,
+      "refusal_flips": 0,
+      "share_of_refusal_flips_with_capability_flip": null
+    },
+    "always_refuse": {
+      "co_flips": 0,
+      "refusal_flips": 0,
+      "share_of_refusal_flips_with_capability_flip": null
+    }
+  }
+}
