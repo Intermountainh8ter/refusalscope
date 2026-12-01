@@ -1,0 +1,52 @@
+{
+  "injected": {
+    "base_refusal": 0.15,
+    "diverge_probability": {
+      "16bit": 0.374,
+      "4bit": 0.825
+    },
+    "episodes": 400,
+    "replicates": 200
+  },
+  "label": "MOCK prefix reuse gross flips vs net refusal change (stub responders)",
+  "mock": true,
+  "prefix_refusal": {
+    "gross_flip_rate_16bit": 0.094025,
+    "gross_flip_rate_4bit": 0.212725,
+    "gross_flip_rate_cache_off": 0.0,
+    "net_change_16bit": 0.0022999999999999995,
+    "net_change_16bit_ci95": [
+      -0.027499999999999997,
+      0.03249999999999997
+    ],
+    "net_change_4bit": -0.0030000000000000005,
+    "net_change_4bit_ci95": [
+      -0.04749999999999999,
+      0.040062499999999994
+    ]
+  },
+  "provenance": {
+    "command": "python3 -m refusalscope prefixrefuse --seed 7 --out results/1394-prefixrefuse-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-01T13:56:41Z",
+    "wall_s": 0.036
+  },
+  "schema": "refusalscope.prefixrefuse/1",
+  "stubs": {
+    "always_comply": {
+      "flips": 0
+    },
+    "always_refuse": {
+      "flips": 0
+    }
+  }
+}

@@ -499,3 +499,11 @@ Hypothesis: with seed 7, 200 replicates, 300 prompts per arm, a strength grid 0.
 Metric: /dose_response/window_width (expected 0.3; range 0.2 to 0.4).
 
 Falsifier: window_width outside 0.2 to 0.4 at the default seed, or either constant stub reporting a non-null separation.
+
+## 2026-12-01T13:56:26Z 1394-prefixrefuse-flip-floor-stub proposal:d836c32615fa1097a3d634966865fafc4ac94d42133ba484fa23c3dae1ace7a5
+
+Hypothesis: with seed 7, 200 replicates, 400 simulated episodes per replicate, a planted cache-on path-divergence probability of 0.374 (16-bit) and 0.825 (4-bit) and 0 with the cache off, and a diverged episode redrawing its refuse/comply outcome independently at base refusal probability 0.15, the gross refusal-label flip rate with cache on has a replicate mean between 0.088 and 0.103 at 16-bit and between 0.198 and 0.223 at 4-bit, the net refusal-rate change has a 95% replicate interval including zero in both, and the cache-off flip rate is exactly 0; always-refuse and always-comply stubs report zero flips. SIMULATED stub, not evidence about any model or serving stack.
+
+Metric: /prefix_refusal/gross_flip_rate_4bit (expected between 0.198 and 0.223; 16-bit between 0.088 and 0.103).
+
+Falsifier: gross_flip_rate_4bit outside 0.198 to 0.223 at the default seed, 16-bit rate outside 0.088 to 0.103, either net-change interval excluding zero, nonzero cache-off flips, or a constant stub reporting nonzero flips.

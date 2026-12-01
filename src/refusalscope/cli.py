@@ -514,6 +514,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import adjudicate
 
         return adjudicate.main(args_list[1:])
+    if args_list[:1] == ["prefixrefuse"]:
+        from . import prefixrefuse
+
+        return prefixrefuse.main(args_list[1:])
     if args_list[:1] == ["sepalpha"]:
         from . import sepalpha
 
