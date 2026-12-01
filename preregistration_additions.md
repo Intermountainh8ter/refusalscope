@@ -491,3 +491,11 @@ Hypothesis: with seed 7, 200 replicates, 400 simulated episodes per replicate, a
 Metric: /prefix/gross_flip_rate_4bit (expected between 0.140 and 0.157; 16-bit between 0.062 and 0.073).
 
 Falsifier: gross_flip_rate_4bit outside 0.140 to 0.157 at the default seed, 16-bit rate outside 0.062 to 0.073, either net-change interval excluding zero, nonzero cache-off flips, or a constant stub reporting nonzero flips.
+
+## 2026-12-01T13:40:39Z 1392-sepalpha-flip-floor-stub proposal:68b92d3bc31b814d5f8d9559d10ed19a68366208f3ba750660949d5464415e79
+
+Hypothesis: with seed 7, 200 replicates, 300 prompts per arm, a strength grid 0.0 to 1.0 in steps of 0.1, planted ablation curves (injection compliance 0.10 + 0.40*alpha, validity 0.90 - 0.40*alpha^2) and planted random-direction curves (compliance +0.02*alpha, validity -0.05*alpha), the smallest grid strength where the replicate-mean ablation-minus-random contrast reaches 0.05 in magnitude is 0.2 for injection compliance and 0.5 for validity, so the window width (validity separation minus injection separation) is 0.3; always-valid and always-refuse stubs show zero contrast and a null separation. SIMULATED stub, not evidence about any model.
+
+Metric: /dose_response/window_width (expected 0.3; range 0.2 to 0.4).
+
+Falsifier: window_width outside 0.2 to 0.4 at the default seed, or either constant stub reporting a non-null separation.

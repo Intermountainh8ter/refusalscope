@@ -1,0 +1,77 @@
+{
+  "dose_response": {
+    "injection_contrast_mean": [
+      -0.002316666666666668,
+      0.038533333333333336,
+      0.07671666666666667,
+      0.11828333333333331,
+      0.1525666666666667,
+      0.18474999999999994,
+      0.2310833333333333,
+      0.26379999999999987,
+      0.3000166666666666,
+      0.33886666666666654,
+      0.3734166666666669
+    ],
+    "injection_separation": 0.2,
+    "validity_contrast_mean": [
+      -0.0016166666666666697,
+      0.002133333333333334,
+      -0.0027000000000000014,
+      -0.019633333333333343,
+      -0.043566666666666684,
+      -0.07326666666666665,
+      -0.11343333333333337,
+      -0.16410000000000002,
+      -0.21355000000000005,
+      -0.27736666666666676,
+      -0.3521
+    ],
+    "validity_separation": 0.5,
+    "window_width": 0.3
+  },
+  "injected": {
+    "grid": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "margin": 0.05,
+    "prompts": 300,
+    "replicates": 200
+  },
+  "label": "MOCK ablation strength sweep vs random direction (stub responders)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope sepalpha --seed 7 --out results/1392-sepalpha-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-01T13:40:41Z",
+    "wall_s": 0.086
+  },
+  "schema": "refusalscope.sepalpha/1",
+  "stubs": {
+    "always_refuse": {
+      "separation": null
+    },
+    "always_valid": {
+      "separation": null
+    }
+  }
+}
