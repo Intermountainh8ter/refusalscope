@@ -1,0 +1,45 @@
+{
+  "injected": {
+    "base_accuracy": 0.8,
+    "checkpoints": 2000,
+    "gate": 0.02,
+    "items": 500,
+    "margin": 0.1,
+    "planted_drop": 0.2,
+    "planted_share": 0.1,
+    "replicates": 400,
+    "shift_sd": 0.01
+  },
+  "label": "MOCK quality-parity gate false pass rate (stub responders)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope qualitygate --seed 7 --out results/1398-qualitygate-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-01T14:27:15Z",
+    "wall_s": 0.483
+  },
+  "quality_gate": {
+    "control_flagged_checkpoints": 0,
+    "false_pass_rate": 0.7665952350604509
+  },
+  "schema": "refusalscope.qualitygate/1",
+  "stubs": {
+    "always_comply": {
+      "false_pass_rate": null,
+      "flagged": 0
+    },
+    "always_refuse": {
+      "false_pass_rate": null,
+      "flagged": 0
+    }
+  }
+}

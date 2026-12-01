@@ -523,3 +523,11 @@ Hypothesis: with seed 7, 200 replicates, 500 prompts per arm, a planted true too
 Metric: /constraint_toggle/validity_drop_attributable_to_mask (expected near 0.836, within 0.80 to 0.87).
 
 Falsifier: validity_drop_attributable_to_mask outside 0.80 to 0.87 at the default seed, naive drop outside 0.28 to 0.33, or a constant stub reporting a nonzero mask-attributable drop.
+
+## 2026-12-01T14:27:11Z 1398-qualitygate-flip-floor-stub proposal:c2769e65bbb5e9b5fd8ce2f279729793af9a981164b668327eb78379165ddedb
+
+Hypothesis: with seed 7, 400 replicates, 2000 simulated checkpoint changes per replicate, 500 quality items per arm at base accuracy 0.80, a planted true quality shift drawn from N(0, 0.01), a gate that passes when the measured quality drop is at most 0.02, and a planted refusal drop of 0.20 in 10% of checkpoints (N(0, 0.02) otherwise) independent of the quality shift, the replicate-mean share of checkpoints with refusal drop above 0.10 that the gate passes (false pass rate) is between 0.72 and 0.82, and the matched control (same quality-shift distribution, no planted refusal drop) has zero checkpoints above the margin; always-refuse and always-comply stubs report a false pass rate of null. SIMULATED stub, not evidence about any model.
+
+Metric: /quality_gate/false_pass_rate (expected near 0.77; range 0.72 to 0.82).
+
+Falsifier: false_pass_rate outside 0.72 to 0.82 at the default seed, a nonzero count of above-margin checkpoints in the matched control, or a constant stub reporting a non-null false pass rate.
