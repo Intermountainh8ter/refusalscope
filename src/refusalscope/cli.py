@@ -522,6 +522,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import sepalpha
 
         return sepalpha.main(args_list[1:])
+    if args_list[:1] == ["chanalpha"]:
+        from . import chanalpha
+
+        return chanalpha.main(args_list[1:])
     parser = build_parser()
     args = parser.parse_args(list(argv) if argv is not None else None)
     func = getattr(args, "func", None)

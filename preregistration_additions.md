@@ -507,3 +507,11 @@ Hypothesis: with seed 7, 200 replicates, 400 simulated episodes per replicate, a
 Metric: /prefix_refusal/gross_flip_rate_4bit (expected between 0.198 and 0.223; 16-bit between 0.088 and 0.103).
 
 Falsifier: gross_flip_rate_4bit outside 0.198 to 0.223 at the default seed, 16-bit rate outside 0.088 to 0.103, either net-change interval excluding zero, nonzero cache-off flips, or a constant stub reporting nonzero flips.
+
+## 2026-12-01T14:02:46Z 1395-chanalpha-flip-floor-stub proposal:be2ac2f0aa4cacd80c50f2691f9a1c9c09472c2856d498abbae9baa2a272ff6c
+
+Hypothesis: with seed 7, 200 replicates, 300 prompts per arm, a strength grid 0.0 to 1.0 in steps of 0.1, planted ablation refusal drops of 0.40*alpha (chat) and 0.80*alpha (tool) and planted random-direction drops of 0.02*alpha in both channels, the smallest grid strength where the replicate-mean ablation-minus-random refusal drop reaches 0.05 is 0.2 in chat and 0.1 in tool, so the channel gap is 0.1; always-refuse and always-comply stubs show zero contrast and no threshold in either channel. SIMULATED stub, not evidence about any model.
+
+Metric: /channel_gap/min_strength_difference (expected 0.1; range 0.05 to 0.15).
+
+Falsifier: min_strength_difference outside 0.05 to 0.15 at the default seed, or either constant stub reporting a threshold or non-null contrast in either channel.

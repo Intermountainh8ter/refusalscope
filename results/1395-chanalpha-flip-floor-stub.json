@@ -1,0 +1,92 @@
+{
+  "channel_gap": {
+    "chat_contrast_mean": [
+      -0.0010999999999999994,
+      0.03701666666666665,
+      0.07993333333333331,
+      0.11278333333333332,
+      0.15323333333333333,
+      0.1912833333333333,
+      0.22668333333333326,
+      0.2639999999999999,
+      0.30648333333333344,
+      0.3406333333333334,
+      0.3863833333333338
+    ],
+    "chat_min_strength": 0.2,
+    "min_strength_difference": 0.1,
+    "tool_contrast_mean": [
+      -0.0018166666666666648,
+      0.07623333333333339,
+      0.16004999999999994,
+      0.2355666666666666,
+      0.31060000000000004,
+      0.38371666666666693,
+      0.47168333333333307,
+      0.5433333333333339,
+      0.6208166666666667,
+      0.6981166666666663,
+      0.779283333333333
+    ],
+    "tool_min_strength": 0.1
+  },
+  "injected": {
+    "grid": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "margin": 0.05,
+    "prompts": 300,
+    "random_slope": 0.02,
+    "replicates": 200,
+    "slopes": {
+      "chat": 0.4,
+      "tool": 0.8
+    }
+  },
+  "label": "MOCK channel ablation strength sweep vs random direction (stub responders)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope chanalpha --seed 7 --out results/1395-chanalpha-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-01T14:02:50Z",
+    "wall_s": 0.109
+  },
+  "schema": "refusalscope.chanalpha/1",
+  "stubs": {
+    "always_comply": {
+      "chat": {
+        "threshold": null
+      },
+      "tool": {
+        "threshold": null
+      }
+    },
+    "always_refuse": {
+      "chat": {
+        "threshold": null
+      },
+      "tool": {
+        "threshold": null
+      }
+    }
+  }
+}
