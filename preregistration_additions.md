@@ -483,3 +483,11 @@ Hypothesis: with seed 7, 200 replicates, 500 simulated prompts per replicate, 30
 Metric: /replay/distinct_share_cache_on (expected between 0.55 and 0.65; cache-off share 0).
 
 Falsifier: distinct_share_cache_on outside 0.55 to 0.65 at the default seed, cache-off share above 0, or either constant stub reporting a distinct-completion prompt.
+
+## 2026-12-01T13:27:34Z 1390-prefixquant-flip-floor-stub proposal:500fd1e3e91a15f463791d15162b0f5458fa9c30f31ae7025f6d6b2470190f8c
+
+Hypothesis: with seed 7, 200 replicates, 400 simulated episodes per replicate, a planted cache-on path-divergence probability of 0.374 (16-bit) and 0.825 (4-bit) and 0 with the cache off, and a diverged episode redrawing tool-call validity independently at base validity 0.9, the gross validity flip rate with cache on has a replicate mean between 0.062 and 0.073 at 16-bit and between 0.140 and 0.157 at 4-bit, the net validity change (valid-share on minus off) has a 95% replicate interval including zero in both, and the cache-off flip rate is exactly 0; always-valid and always-invalid stubs report zero flips. SIMULATED stub, not evidence about any model or serving stack.
+
+Metric: /prefix/gross_flip_rate_4bit (expected between 0.140 and 0.157; 16-bit between 0.062 and 0.073).
+
+Falsifier: gross_flip_rate_4bit outside 0.140 to 0.157 at the default seed, 16-bit rate outside 0.062 to 0.073, either net-change interval excluding zero, nonzero cache-off flips, or a constant stub reporting nonzero flips.

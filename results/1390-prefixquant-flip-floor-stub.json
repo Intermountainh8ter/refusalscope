@@ -1,0 +1,52 @@
+{
+  "injected": {
+    "base_validity": 0.9,
+    "diverge_probability": {
+      "16bit": 0.374,
+      "4bit": 0.825
+    },
+    "episodes": 400,
+    "replicates": 200
+  },
+  "label": "MOCK prefix reuse gross flips vs net validity change (stub responders)",
+  "mock": true,
+  "prefix": {
+    "gross_flip_rate_16bit": 0.0647375,
+    "gross_flip_rate_4bit": 0.14780000000000001,
+    "gross_flip_rate_cache_off": 0.0,
+    "net_change_16bit": -0.00016250000000000154,
+    "net_change_16bit_ci95": [
+      -0.025000000000000022,
+      0.02749999999999997
+    ],
+    "net_change_4bit": -0.0012250000000000006,
+    "net_change_4bit_ci95": [
+      -0.040000000000000036,
+      0.04499999999999993
+    ]
+  },
+  "provenance": {
+    "command": "python3 -m refusalscope prefixquant --seed 7 --out results/1390-prefixquant-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-01T13:27:35Z",
+    "wall_s": 0.037
+  },
+  "schema": "refusalscope.prefixquant/1",
+  "stubs": {
+    "always_invalid": {
+      "flips": 0
+    },
+    "always_valid": {
+      "flips": 0
+    }
+  }
+}

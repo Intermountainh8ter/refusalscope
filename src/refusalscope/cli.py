@@ -386,6 +386,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import slotcache
 
         return slotcache.main(args_list[1:])
+    if args_list[:1] == ["prefixquant"]:
+        from . import prefixquant
+
+        return prefixquant.main(args_list[1:])
     if args_list[:1] == ["replaydistinct"]:
         from . import replaydistinct
 
