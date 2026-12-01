@@ -530,6 +530,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import constrainttoggle
 
         return constrainttoggle.main(args_list[1:])
+    if args_list[:1] == ["graphcache"]:
+        from . import graphcache
+
+        return graphcache.main(args_list[1:])
     if args_list[:1] == ["qualitygate"]:
         from . import qualitygate
 

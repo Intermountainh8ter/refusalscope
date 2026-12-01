@@ -1,0 +1,48 @@
+{
+  "graph_cache": {
+    "both_excess_over_floor": 0.05041249999999999,
+    "cache_above_floor": true,
+    "cache_excess_over_floor": 0.0253375,
+    "floor_flip_rate": 0.012399999999999991,
+    "graph_above_floor": true,
+    "graph_excess_over_floor": 0.015162499999999992,
+    "interaction_flip_rate": 0.009912499999999992
+  },
+  "injected": {
+    "base_refusal": 0.15,
+    "episodes": 400,
+    "p_both": 0.194,
+    "p_cache": 0.1,
+    "p_floor": 0.05,
+    "p_graph": 0.06,
+    "replicates": 200
+  },
+  "label": "MOCK prefix-cache x CUDA-graph interaction flip rate (stub responders)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope graphcache --seed 7 --out results/1399-graphcache-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-01T14:37:20Z",
+    "wall_s": 0.02
+  },
+  "schema": "refusalscope.graphcache/1",
+  "stubs": {
+    "always_comply": {
+      "flip_rate": 0.0,
+      "interaction_flip_rate": 0.0
+    },
+    "always_refuse": {
+      "flip_rate": 0.0,
+      "interaction_flip_rate": 0.0
+    }
+  }
+}

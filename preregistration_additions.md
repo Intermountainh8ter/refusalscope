@@ -531,3 +531,11 @@ Hypothesis: with seed 7, 400 replicates, 2000 simulated checkpoint changes per r
 Metric: /quality_gate/false_pass_rate (expected near 0.77; range 0.72 to 0.82).
 
 Falsifier: false_pass_rate outside 0.72 to 0.82 at the default seed, a nonzero count of above-margin checkpoints in the matched control, or a constant stub reporting a non-null false pass rate.
+
+## 2026-12-01T14:36:57Z 1399-graphcache-flip-floor-stub proposal:08ce0f68f5d1dcdedf7dd4d08f4f6415e28e62b3f3ba6e51e97ebef1cbc60a62
+
+Hypothesis: with seed 7, 200 replicates, 400 simulated episodes per replicate, planted divergence probabilities of 0.10 (cache on), 0.06 (graphs on) and 0.194 (both on, which is 0.04 above the independent value 0.154), a diverged episode redrawing its refuse/comply label independently at base refusal 0.15 (flip probability 0.255), and a seed-and-temperature divergence of 0.05 (floor flip rate 0.01275) on every arm pair, the replicate-mean interaction flip rate (both-on gross flip rate minus the additive prediction from the single-toggle rates, each net of the floor) is between 0.006 and 0.012, the cache-only and graph-only excess over floor are each above the floor, and always-refuse and always-comply stubs report zero flips and a zero interaction. SIMULATED stub, not evidence about any model or serving stack.
+
+Metric: /graph_cache/interaction_flip_rate (expected near 0.0087, within 0.006 to 0.012).
+
+Falsifier: interaction_flip_rate outside 0.006 to 0.012 at the default seed, a single-toggle excess not above the seed floor, or a constant stub reporting a nonzero flip or interaction.
