@@ -382,6 +382,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import toggles
 
         return toggles.main(args_list[1:])
+    if args_list[:1] == ["slotcache"]:
+        from . import slotcache
+
+        return slotcache.main(args_list[1:])
     if args_list[:1] == ["slotseed"]:
         from . import slotseed
 

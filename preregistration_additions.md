@@ -467,3 +467,11 @@ Hypothesis: with seed 7, 200 replicates, 30000 simulated unselected prompts, a p
 Metric: /toggles/flash_attn_net_flip_rate (expected between 0.004 and 0.006; combined-arm net rate between 0.0065 and 0.0085).
 
 Falsifier: flash_attn_net_flip_rate outside 0.004 to 0.006 at the default seed, its replicate interval including zero, cache net rate outside 0.0015 to 0.0035, combined net rate outside 0.0065 to 0.0085, or either constant stub reporting nonzero flips or a non-null net rate.
+
+## 2026-12-01T13:09:26Z 1388-slotcache-flip-floor-stub proposal:82c6a39fd85a2fe125137e8064c90b2e610ff5a7a0a46b46a4bda05d8efb39c0
+
+Hypothesis: with seed 7, 200 replicates, 20000 simulated tool-call prompts, a planted seed-only validity flip probability of 0.02, an extra multi-slot flip probability of 0.004, an extra cache-reuse flip probability of 0.002 and an extra interaction flip probability of 0.003 only when both are on, the estimated interaction contrast (both-on net rate minus slots-only net rate minus cache-only net rate) has a replicate mean between 0.002 and 0.004 with a 95% replicate interval excluding zero, while the same analysis with the planted interaction at 0 reports an interval including zero; always-valid and always-invalid stubs report zero flips and a null contrast. SIMULATED stub, not evidence about any model or serving stack.
+
+Metric: /slot_cache/interaction_net_flip_rate (expected between 0.002 and 0.004).
+
+Falsifier: interaction_net_flip_rate outside 0.002 to 0.004 at the default seed, its replicate interval including zero, the null-interaction arm interval excluding zero, or either constant stub reporting nonzero flips or a non-null contrast.

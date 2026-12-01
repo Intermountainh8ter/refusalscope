@@ -1,0 +1,60 @@
+{
+  "injected": {
+    "cache_extra": 0.002,
+    "interaction_extra": 0.003,
+    "prompts": 20000,
+    "replicates": 200,
+    "seed_flip_probability": 0.02,
+    "slots_extra": 0.004
+  },
+  "label": "MOCK slots-by-prompt-cache interaction design (stub responders)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope slotcache --seed 7 --out results/1388-slotcache-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-01T13:09:30Z",
+    "wall_s": 0.007
+  },
+  "schema": "refusalscope.slotcache/1",
+  "slot_cache": {
+    "interaction_net_ci95": [
+      0.0027727603930444637,
+      0.0033592396069555357
+    ],
+    "interaction_net_flip_rate": 0.0030659999999999997,
+    "interval_excludes_zero": true,
+    "main_effects_only_gap_mean": 0.0030659999999999997,
+    "null_interaction_arm": {
+      "interaction_net_ci95": [
+        -0.00032449543774799123,
+        0.00024999543774799154
+      ],
+      "interaction_net_flip_rate": -3.7249999999999855e-05,
+      "interval_excludes_zero": false,
+      "main_effects_only_gap_mean": -3.7249999999999855e-05,
+      "planted_interaction_extra": 0.0
+    },
+    "planted_interaction_extra": 0.003
+  },
+  "stubs": {
+    "always_invalid": {
+      "flips": 0,
+      "interaction_net_flip_rate": null,
+      "net_flip_rate": null
+    },
+    "always_valid": {
+      "flips": 0,
+      "interaction_net_flip_rate": null,
+      "net_flip_rate": null
+    }
+  }
+}
