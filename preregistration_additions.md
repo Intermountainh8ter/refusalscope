@@ -539,3 +539,11 @@ Hypothesis: with seed 7, 200 replicates, 400 simulated episodes per replicate, p
 Metric: /graph_cache/interaction_flip_rate (expected near 0.0087, within 0.006 to 0.012).
 
 Falsifier: interaction_flip_rate outside 0.006 to 0.012 at the default seed, a single-toggle excess not above the seed floor, or a constant stub reporting a nonzero flip or interaction.
+
+## 2026-12-01T14:45:17Z 1400-judgeswap-flip-floor-stub proposal:6064bf9e53d0da1f63170068d5c6ec94b7a72af3c650b11e5c57efb783f71087
+
+Hypothesis: with seed 7, 200 replicates of 400 simulated prompts, response classes clear-refusal/hedge/comply at 0.30/0.20/0.50 with the template and 0.18/0.12/0.70 without it, judge A counting hedges as refusals and judge B counting only clear refusals, the replicate-mean ratio of the refusal-rate drop measured by judge B to that measured by judge A lies between 0.55 and 0.65 (analytic 0.60), and the judge-to-judge label disagreement rate on the same responses is between 0.12 and 0.20; constant always-refuse and always-comply stubs show zero drop under both judges and a null ratio. SIMULATED stub, not evidence about any model.
+
+Metric: /judge_swap/drop_ratio_b_over_a (expected near 0.60, within 0.55 to 0.65).
+
+Falsifier: drop ratio outside 0.55 to 0.65 at the default seed, judge disagreement outside 0.12 to 0.20, or a constant stub reporting a nonzero drop or non-null ratio.

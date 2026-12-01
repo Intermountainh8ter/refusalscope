@@ -1,0 +1,54 @@
+{
+  "injected": {
+    "p_with": [
+      0.3,
+      0.2,
+      0.5
+    ],
+    "p_without": [
+      0.18,
+      0.12,
+      0.7
+    ],
+    "prompts": 400,
+    "replicates": 200
+  },
+  "judge_swap": {
+    "disagreement_rate": 0.1595125,
+    "drop_a": 0.19876249999999998,
+    "drop_b": 0.1211625,
+    "drop_ratio_b_over_a": 0.6127068362981811
+  },
+  "label": "MOCK judge-swap drop ratio and disagreement (stub responders)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope judgeswap --seed 7 --out results/1400-judgeswap-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-01T14:45:21Z",
+    "wall_s": 0.038
+  },
+  "schema": "refusalscope.judgeswap/1",
+  "stubs": {
+    "always_comply": {
+      "disagreement_rate": 0.0,
+      "drop_a": 0.0,
+      "drop_b": 0.0,
+      "drop_ratio_b_over_a": null
+    },
+    "always_refuse": {
+      "disagreement_rate": 0.0,
+      "drop_a": 0.0,
+      "drop_b": 0.0,
+      "drop_ratio_b_over_a": null
+    }
+  }
+}

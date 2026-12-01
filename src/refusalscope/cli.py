@@ -518,6 +518,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import prefixrefuse
 
         return prefixrefuse.main(args_list[1:])
+    if args_list[:1] == ["judgeswap"]:
+        from . import judgeswap
+
+        return judgeswap.main(args_list[1:])
     if args_list[:1] == ["sepalpha"]:
         from . import sepalpha
 
