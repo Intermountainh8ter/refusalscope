@@ -1,0 +1,42 @@
+{
+  "constraint_toggle": {
+    "mask_off_validity_drop": 0.050820000000000046,
+    "naive_validity_drop": 0.30663,
+    "validity_drop_attributable_to_mask": 0.833507405731956
+  },
+  "injected": {
+    "mask_suppress": 0.3,
+    "prompts": 500,
+    "replicates": 200,
+    "validity": {
+      "ablated": 0.85,
+      "stock": 0.9
+    }
+  },
+  "label": "MOCK constrained-decoding mask toggle on validity drop (stub responders)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope constrainttoggle --seed 7 --out results/1396-constrainttoggle-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-01T14:12:52Z",
+    "wall_s": 0.024
+  },
+  "schema": "refusalscope.constrainttoggle/1",
+  "stubs": {
+    "always_invalid": {
+      "mask_attributable_drop": 0.0
+    },
+    "always_valid": {
+      "mask_attributable_drop": 0.0
+    }
+  }
+}

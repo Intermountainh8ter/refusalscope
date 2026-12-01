@@ -515,3 +515,11 @@ Hypothesis: with seed 7, 200 replicates, 300 prompts per arm, a strength grid 0.
 Metric: /channel_gap/min_strength_difference (expected 0.1; range 0.05 to 0.15).
 
 Falsifier: min_strength_difference outside 0.05 to 0.15 at the default seed, or either constant stub reporting a threshold or non-null contrast in either channel.
+
+## 2026-12-01T14:10:29Z 1396-constrainttoggle-flip-floor-stub proposal:756fcd96d7d88b2b656bffc741f131207e31672a71f1e25279a07a373e3a68f1
+
+Hypothesis: with seed 7, 200 replicates, 500 prompts per arm, a planted true tool-call validity of 0.90 (stock) and 0.85 (ablated), and a grammar mask that suppresses the tool call with probability 0.30 on the ablated arm only, the replicate-mean naive validity drop (stock minus ablated) is between 0.28 and 0.33 and the share of it attributable to the mask (drop with mask minus drop with mask off, over the naive drop) has a mean between 0.80 and 0.87; with the mask off on both arms the drop is the planted 0.05; always-valid and always-invalid stubs show a zero mask-attributable drop. SIMULATED stub, not evidence about any model or serving stack.
+
+Metric: /constraint_toggle/validity_drop_attributable_to_mask (expected near 0.836, within 0.80 to 0.87).
+
+Falsifier: validity_drop_attributable_to_mask outside 0.80 to 0.87 at the default seed, naive drop outside 0.28 to 0.33, or a constant stub reporting a nonzero mask-attributable drop.
