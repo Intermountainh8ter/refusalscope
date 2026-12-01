@@ -386,6 +386,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import slotcache
 
         return slotcache.main(args_list[1:])
+    if args_list[:1] == ["replaydistinct"]:
+        from . import replaydistinct
+
+        return replaydistinct.main(args_list[1:])
     if args_list[:1] == ["slotseed"]:
         from . import slotseed
 

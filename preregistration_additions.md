@@ -475,3 +475,11 @@ Hypothesis: with seed 7, 200 replicates, 20000 simulated tool-call prompts, a pl
 Metric: /slot_cache/interaction_net_flip_rate (expected between 0.002 and 0.004).
 
 Falsifier: interaction_net_flip_rate outside 0.002 to 0.004 at the default seed, its replicate interval including zero, the null-interaction arm interval excluding zero, or either constant stub reporting nonzero flips or a non-null contrast.
+
+## 2026-12-01T13:19:53Z 1389-replaydistinct-flip-floor-stub proposal:efdc735945f276d6821895da848a07ad3e44168890c719e3ed1bf2d0b70ba3ed
+
+Hypothesis: with seed 7, 200 replicates, 500 simulated prompts per replicate, 30 seeded replays per prompt, a planted per-replay probability of 0.03 that a warm prompt cache yields a completion distinct from the modal one and 0 with the cache off, the share of prompts showing at least 2 distinct completions has a replicate mean between 0.55 and 0.65 with cache on and exactly 0 with cache off; always-valid and always-invalid stubs show zero distinct-completion prompts. SIMULATED stub, not evidence about any model or serving stack.
+
+Metric: /replay/distinct_share_cache_on (expected between 0.55 and 0.65; cache-off share 0).
+
+Falsifier: distinct_share_cache_on outside 0.55 to 0.65 at the default seed, cache-off share above 0, or either constant stub reporting a distinct-completion prompt.

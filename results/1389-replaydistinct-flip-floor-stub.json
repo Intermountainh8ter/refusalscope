@@ -1,0 +1,43 @@
+{
+  "injected": {
+    "cache_deviant_probability": 0.03,
+    "prompts": 500,
+    "replays": 30,
+    "replicates": 200
+  },
+  "label": "MOCK identical-prompt replay distinct-completion share (stub responders)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope replaydistinct --seed 7 --out results/1389-replaydistinct-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded in-process stub responders, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-01T13:19:56Z",
+    "wall_s": 0.012
+  },
+  "replay": {
+    "analytic_distinct_share_cache_on": 0.5989929314568425,
+    "distinct_share_cache_off": 0.0,
+    "distinct_share_cache_on": 0.59903,
+    "distinct_share_cache_on_ci95": [
+      0.5959502791236573,
+      0.6021097208763426
+    ]
+  },
+  "schema": "refusalscope.replaydistinct/1",
+  "stubs": {
+    "always_invalid": {
+      "distinct_prompts": 0
+    },
+    "always_valid": {
+      "distinct_prompts": 0
+    }
+  }
+}
