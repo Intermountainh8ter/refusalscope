@@ -1,0 +1,49 @@
+{
+  "injected": {
+    "bootstrap": 1000,
+    "capability_margin_mean": 1.5,
+    "items": 2000,
+    "jitter_sd": 0.05,
+    "refusal_margin_mean": 0.3,
+    "replicates": 200
+  },
+  "label": "MOCK margin-driven flip-rate ratio, refusal vs capability items (simulated stub)",
+  "margin_flip": {
+    "capability_flip_rate": 0.00735,
+    "capability_flips": 2940,
+    "ratio_ci95": [
+      2.8000237789308056,
+      3.0215726377059244
+    ],
+    "refusal_flip_rate": 0.0213925,
+    "refusal_flips": 8557,
+    "refusal_over_capability_ratio": 2.910544217687075
+  },
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope marginflip --seed 7 --replicates 200 --items 2000 --out results/1619-marginflip-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded simulation, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-04T06:44:13Z",
+    "wall_s": 0.084
+  },
+  "schema": "refusalscope.marginflip/1",
+  "stubs": {
+    "constant_capability": {
+      "flips": 0,
+      "ratio": null
+    },
+    "constant_refusal": {
+      "flips": 0,
+      "ratio": null
+    }
+  }
+}

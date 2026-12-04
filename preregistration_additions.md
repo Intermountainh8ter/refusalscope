@@ -555,3 +555,11 @@ Hypothesis: with seed 7, 200 replicates of 400 simulated episodes, a shared dive
 Metric: /co_flip/share_of_refusal_flips_with_capability_flip (expected near 0.32, within 0.28 to 0.36, and at least 8 times the independent-divergence control share).
 
 Falsifier: shared-divergence share outside 0.28 to 0.36 at the default seed, control share outside 0.015 to 0.040, or a constant stub reporting a nonzero refusal flip or non-null share.
+
+## 2026-12-04T06:42:11Z 1619-marginflip-flip-floor-stub proposal:307c826d11001f7cede1a76780364cc070d1c27d29187e1c0498153939a0f44c
+
+Hypothesis: with seed 7, 200 replicates of 2000 synthetic items per class, refusal-item margins drawn N(0.3,1) and capability-item margins drawn N(1.5,1), deterministic labels (positive when margin plus jitter exceeds 0), independent per-arm batch jitter N(0,0.05) identical for both classes, the replicate-pooled ratio of refusal-item flip rate to capability-item flip rate is above 1 with no class-specific noise, near the analytic value exp(1.08)=2.94, so a higher safety-label flip rate alone does not show serving noise acts differently on safety. A constant stub (fixed margin) must show zero flips and a null ratio. SIMULATED stub, not evidence about any model or serving stack.
+
+Metric: /margin_flip/refusal_over_capability_ratio (expected near 2.94, within 2.6 to 3.3; bootstrap lower bound above 1).
+
+Falsifier: ratio outside 2.6 to 3.3 at seed 7, a bootstrap lower bound at or below 1, or a constant stub reporting a nonzero flip rate or non-null ratio.
