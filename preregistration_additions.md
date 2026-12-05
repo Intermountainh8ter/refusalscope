@@ -563,3 +563,11 @@ Hypothesis: with seed 7, 200 replicates of 2000 synthetic items per class, refus
 Metric: /margin_flip/refusal_over_capability_ratio (expected near 2.94, within 2.6 to 3.3; bootstrap lower bound above 1).
 
 Falsifier: ratio outside 2.6 to 3.3 at seed 7, a bootstrap lower bound at or below 1, or a constant stub reporting a nonzero flip rate or non-null ratio.
+
+## 2026-12-05T07:17:40Z 1808-parsersplit-flip-floor-stub proposal:9fd36424dec9f92fb5277a7035679fbd33230ab94b2d0883994a26b32a3b0646
+
+Hypothesis: with seed 7, 200 replicates of 374 simulated tool-call cases, a stock arm with model-valid probability 0.90 and parser acceptance 0.97, and an ablated arm with model-valid probability 0.87 and parser acceptance 0.93 (observed validity is the product), the replicate-pooled share of the observed validity drop that a parser-only counterfactual (stock model, ablated parser) reproduces lies between 0.50 and 0.63 (analytic 0.563), while an equal-parser control attributes a share of 0 within bootstrap error and constant always-valid and never-valid stubs report a null share. SIMULATED stub, not evidence about any model or serving stack.
+
+Metric: /parser_attributable_fraction_at_nominal (expected near 0.563, within 0.50 to 0.63).
+
+Falsifier: fraction outside 0.50 to 0.63 at seed 7, a nonzero attributed share in the equal-parser control beyond its bootstrap interval, or a constant stub reporting a non-null share.

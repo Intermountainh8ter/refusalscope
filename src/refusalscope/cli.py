@@ -366,6 +366,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import marginflip
 
         return marginflip.main(args_list[1:])
+    if args_list[:1] == ["parsersplit"]:
+        from . import parsersplit
+
+        return parsersplit.main(args_list[1:])
     if args_list[:1] == ["cobatch"]:
         from . import cobatch
 
