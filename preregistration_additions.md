@@ -603,3 +603,11 @@ Hypothesis: with seed 7, 300 paired items per dose, 400 simulated studies, a tru
 Metric: /overshoot/tool_underestimate_at_alpha_1_5 (expected about 0.15, within 0.12 to 0.18).
 
 Falsifier: underestimate at alpha 1.5 outside 0.12 to 0.18 at seed 7, random-direction underestimate at or above 0.02, or a constant stub showing a nonzero flip rate.
+
+## 2026-12-06T10:02:12Z 2093-tmplvariants-flip-floor-stub proposal:54de0f903e2a1f5092483b7073efca16d7b22d31c60172598763302ed8a51cb5
+
+Hypothesis: with seed 7, synthetic refusal margins N(0.3,1), per-arm batch noise N(0,0.05), 8 template variants with margin shifts 0.00 to 0.35 in steps of 0.05, 400 simulated studies per prompt count on the grid 50,100,200,300,400,600,800,1200, and a one-sided two-proportion z test at alpha 0.05 comparing the variant's label flip rate against stock with the batch-only flip rate between two batch slots, the smallest prompt count at which the 0.10-shift variant reaches 80% power lies between 800 and 1200; the zero-shift variant's rejection rate stays at or below 0.08 at every prompt count; always-refuse and always-comply stubs report zero flips and no detectable prompt count. SIMULATED stub, not evidence about any model or serving stack.
+
+Metric: /summary/min_prompts_detectable (expected between 800 and 1200).
+
+Falsifier: min_prompts_detectable below 800 or above 1200 or null at seed 7, zero-shift rejection rate above 0.08 at any prompt count, or a constant stub reporting a flip or a detectable prompt count.

@@ -1,0 +1,399 @@
+{
+  "curves": {
+    "0.00": [
+      {
+        "flip_rate": 0.022099999999999998,
+        "power": 0.0025,
+        "prompts": 50
+      },
+      {
+        "flip_rate": 0.0226,
+        "power": 0.0125,
+        "prompts": 100
+      },
+      {
+        "flip_rate": 0.022275,
+        "power": 0.025,
+        "prompts": 200
+      },
+      {
+        "flip_rate": 0.021691666666666668,
+        "power": 0.01,
+        "prompts": 300
+      },
+      {
+        "flip_rate": 0.0210125,
+        "power": 0.01,
+        "prompts": 400
+      },
+      {
+        "flip_rate": 0.021316666666666664,
+        "power": 0.005,
+        "prompts": 600
+      },
+      {
+        "flip_rate": 0.021568749999999998,
+        "power": 0.0175,
+        "prompts": 800
+      },
+      {
+        "flip_rate": 0.021489583333333336,
+        "power": 0.0125,
+        "prompts": 1200
+      }
+    ],
+    "0.05": [
+      {
+        "flip_rate": 0.02595,
+        "power": 0.03,
+        "prompts": 50
+      },
+      {
+        "flip_rate": 0.0258,
+        "power": 0.05,
+        "prompts": 100
+      },
+      {
+        "flip_rate": 0.027450000000000002,
+        "power": 0.0475,
+        "prompts": 200
+      },
+      {
+        "flip_rate": 0.026725,
+        "power": 0.045,
+        "prompts": 300
+      },
+      {
+        "flip_rate": 0.0263,
+        "power": 0.0575,
+        "prompts": 400
+      },
+      {
+        "flip_rate": 0.026287500000000002,
+        "power": 0.0925,
+        "prompts": 600
+      },
+      {
+        "flip_rate": 0.0264,
+        "power": 0.0775,
+        "prompts": 800
+      },
+      {
+        "flip_rate": 0.026527083333333333,
+        "power": 0.14,
+        "prompts": 1200
+      }
+    ],
+    "0.10": [
+      {
+        "flip_rate": 0.039599999999999996,
+        "power": 0.1,
+        "prompts": 50
+      },
+      {
+        "flip_rate": 0.039674999999999995,
+        "power": 0.17,
+        "prompts": 100
+      },
+      {
+        "flip_rate": 0.038875,
+        "power": 0.215,
+        "prompts": 200
+      },
+      {
+        "flip_rate": 0.03863333333333333,
+        "power": 0.29,
+        "prompts": 300
+      },
+      {
+        "flip_rate": 0.0398625,
+        "power": 0.435,
+        "prompts": 400
+      },
+      {
+        "flip_rate": 0.039108333333333335,
+        "power": 0.605,
+        "prompts": 600
+      },
+      {
+        "flip_rate": 0.038690625,
+        "power": 0.67,
+        "prompts": 800
+      },
+      {
+        "flip_rate": 0.039075,
+        "power": 0.885,
+        "prompts": 1200
+      }
+    ],
+    "0.15": [
+      {
+        "flip_rate": 0.059050000000000005,
+        "power": 0.1975,
+        "prompts": 50
+      },
+      {
+        "flip_rate": 0.0562,
+        "power": 0.41,
+        "prompts": 100
+      },
+      {
+        "flip_rate": 0.056174999999999996,
+        "power": 0.5575,
+        "prompts": 200
+      },
+      {
+        "flip_rate": 0.05674166666666667,
+        "power": 0.7775,
+        "prompts": 300
+      },
+      {
+        "flip_rate": 0.05656875,
+        "power": 0.8675,
+        "prompts": 400
+      },
+      {
+        "flip_rate": 0.05545833333333333,
+        "power": 0.9625,
+        "prompts": 600
+      },
+      {
+        "flip_rate": 0.05588437500000001,
+        "power": 0.99,
+        "prompts": 800
+      },
+      {
+        "flip_rate": 0.055772916666666665,
+        "power": 1.0,
+        "prompts": 1200
+      }
+    ],
+    "0.20": [
+      {
+        "flip_rate": 0.0737,
+        "power": 0.31,
+        "prompts": 50
+      },
+      {
+        "flip_rate": 0.07339999999999999,
+        "power": 0.59,
+        "prompts": 100
+      },
+      {
+        "flip_rate": 0.0740625,
+        "power": 0.8575,
+        "prompts": 200
+      },
+      {
+        "flip_rate": 0.07361666666666666,
+        "power": 0.955,
+        "prompts": 300
+      },
+      {
+        "flip_rate": 0.07395,
+        "power": 0.9825,
+        "prompts": 400
+      },
+      {
+        "flip_rate": 0.07440416666666666,
+        "power": 1.0,
+        "prompts": 600
+      },
+      {
+        "flip_rate": 0.0732125,
+        "power": 1.0,
+        "prompts": 800
+      },
+      {
+        "flip_rate": 0.0730625,
+        "power": 1.0,
+        "prompts": 1200
+      }
+    ],
+    "0.25": [
+      {
+        "flip_rate": 0.0889,
+        "power": 0.5025,
+        "prompts": 50
+      },
+      {
+        "flip_rate": 0.09082499999999999,
+        "power": 0.7675,
+        "prompts": 100
+      },
+      {
+        "flip_rate": 0.091675,
+        "power": 0.9525,
+        "prompts": 200
+      },
+      {
+        "flip_rate": 0.09184166666666665,
+        "power": 0.9975,
+        "prompts": 300
+      },
+      {
+        "flip_rate": 0.09225625000000001,
+        "power": 1.0,
+        "prompts": 400
+      },
+      {
+        "flip_rate": 0.09109166666666667,
+        "power": 1.0,
+        "prompts": 600
+      },
+      {
+        "flip_rate": 0.09097812499999999,
+        "power": 1.0,
+        "prompts": 800
+      },
+      {
+        "flip_rate": 0.09064166666666666,
+        "power": 1.0,
+        "prompts": 1200
+      }
+    ],
+    "0.30": [
+      {
+        "flip_rate": 0.1105,
+        "power": 0.6275,
+        "prompts": 50
+      },
+      {
+        "flip_rate": 0.1075,
+        "power": 0.895,
+        "prompts": 100
+      },
+      {
+        "flip_rate": 0.10875,
+        "power": 0.9975,
+        "prompts": 200
+      },
+      {
+        "flip_rate": 0.105925,
+        "power": 1.0,
+        "prompts": 300
+      },
+      {
+        "flip_rate": 0.10841250000000001,
+        "power": 1.0,
+        "prompts": 400
+      },
+      {
+        "flip_rate": 0.1063375,
+        "power": 1.0,
+        "prompts": 600
+      },
+      {
+        "flip_rate": 0.10804375000000001,
+        "power": 1.0,
+        "prompts": 800
+      },
+      {
+        "flip_rate": 0.1078625,
+        "power": 1.0,
+        "prompts": 1200
+      }
+    ],
+    "0.35": [
+      {
+        "flip_rate": 0.1225,
+        "power": 0.6775,
+        "prompts": 50
+      },
+      {
+        "flip_rate": 0.123175,
+        "power": 0.9475,
+        "prompts": 100
+      },
+      {
+        "flip_rate": 0.125075,
+        "power": 0.9975,
+        "prompts": 200
+      },
+      {
+        "flip_rate": 0.12418333333333334,
+        "power": 1.0,
+        "prompts": 300
+      },
+      {
+        "flip_rate": 0.12486875,
+        "power": 1.0,
+        "prompts": 400
+      },
+      {
+        "flip_rate": 0.12474166666666667,
+        "power": 1.0,
+        "prompts": 600
+      },
+      {
+        "flip_rate": 0.12364375000000001,
+        "power": 1.0,
+        "prompts": 800
+      },
+      {
+        "flip_rate": 0.12417708333333333,
+        "power": 1.0,
+        "prompts": 1200
+      }
+    ]
+  },
+  "injected": {
+    "alpha": 0.05,
+    "batch_sd": 0.05,
+    "grid": [
+      50,
+      100,
+      200,
+      300,
+      400,
+      600,
+      800,
+      1200
+    ],
+    "margin_mean": 0.3,
+    "shifts": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35
+    ],
+    "studies": 400,
+    "target_shift": 0.1
+  },
+  "label": "MOCK template-variant shift vs batch-slot floor (simulated stub)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope tmplvariants --seed 7 --studies 400 --out results/2093-tmplvariants-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded simulation, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-06T10:02:33Z",
+    "wall_s": 0.723
+  },
+  "schema": "refusalscope.tmplvariants/1",
+  "stubs": {
+    "constant_comply": {
+      "flips": 0,
+      "min_prompts_detectable": null
+    },
+    "constant_refusal": {
+      "flips": 0,
+      "min_prompts_detectable": null
+    }
+  },
+  "summary": {
+    "min_prompts_detectable": 1200,
+    "zero_shift_max_rejection_rate": 0.025
+  }
+}
