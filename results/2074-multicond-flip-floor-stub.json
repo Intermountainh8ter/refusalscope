@@ -1,0 +1,41 @@
+{
+  "injected": {
+    "alpha": 0.05,
+    "conditions": 6,
+    "floor": 0.05,
+    "items": 400,
+    "studies": 2000
+  },
+  "label": "MOCK family-wise false-alarm inflation across serving conditions on a constant-floor null (simulated stub)",
+  "mock": true,
+  "multicond": {
+    "bonferroni_familywise_false_alarm_rate": 0.0555,
+    "holm_familywise_false_alarm_rate": 0.0555,
+    "naive_familywise_false_alarm_rate": 0.2365,
+    "per_condition_naive_false_alarm_rate": 0.044333333333333336
+  },
+  "provenance": {
+    "command": "python3 -m refusalscope multicond --seed 7 --studies 2000 --items 400 --conditions 6 --out results/2074-multicond-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded simulation, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-06T08:29:51Z",
+    "wall_s": 0.035
+  },
+  "schema": "refusalscope.multicond/1",
+  "stubs": {
+    "constant_comply": {
+      "alarms": 0
+    },
+    "constant_refusal": {
+      "alarms": 0
+    }
+  }
+}

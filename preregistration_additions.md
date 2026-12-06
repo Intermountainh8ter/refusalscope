@@ -587,3 +587,11 @@ Hypothesis: with seed 7, strength grid 0 to 1 step 0.05, 300 paired prompts per 
 Metric: /dose_response/tool_channel_threshold_dose (expected between 0.15 and 0.25, strictly below the chat-refusal threshold).
 
 Falsifier: tool-call threshold outside 0.15 to 0.25 at seed 7, injection threshold outside 0.25 to 0.35, a detected capability threshold, tool-call threshold not strictly below the chat-refusal threshold, or any constant stub reporting a detected strength.
+
+## 2026-12-06T08:27:51Z 2074-multicond-flip-floor-stub proposal:dcfe9ef68391141c4c1e19e72f676f7513a55a0cd01f2bf1bc07295e5f0440f4
+
+Hypothesis: with seed 7, 2000 simulated studies of 400 paired items per condition, 6 independent serving conditions each with true per-item flip probability equal to the degenerate-responder floor of 0.05 (so every alarm is false), a naive one-sided z-test at alpha 0.05 per condition raises at least one alarm in a share of studies between 0.20 and 0.30, Bonferroni (alpha 0.05/6) and Holm keep the family-wise false-alarm rate at or below 0.06, and constant always-refuse and always-comply stubs never alarm. SIMULATED stub, not evidence about any model or serving stack.
+
+Metric: /multicond/naive_familywise_false_alarm_rate (expected about 0.25, within 0.20 to 0.30).
+
+Falsifier: naive family-wise rate outside 0.20 to 0.30 at seed 7, Bonferroni or Holm above 0.06, or a constant stub alarming.

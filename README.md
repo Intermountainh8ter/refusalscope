@@ -260,3 +260,7 @@ Stub-only simulation, not a model result. At refusal probability 0.30 vs 0.33 an
 Stub-only simulation, not a model result. With batch jitter 0.05 on both arms and an extra fixed per-prompt system-prompt-date perturbation on one arm, the smallest perturbation amplitude at which the refusal flip rate reaches 0.05 is 0.15; always-refuse and always-comply stubs report a flip rate of 0.0. Source: `results/871-datenuisance-flip-floor-stub.json`. Reproduce: `python3 -m refusalscope datenuisance --seed 7 --out results/871-datenuisance-flip-floor-stub.json`.
 
 Stub-only simulation, not a model result. With harmful refusal falling by 0.90 per unit ablation strength and benign tool use by 0.30 per unit strength, the mean width of the strength window where the observed refusal drop is at least 0.30 and benign suppression stays within 0.15 is 0.1666 (analytic 0.16666666666666669); always-refuse and never-call stubs report a width of 0.0. Source: `results/872-benignsuppress-flip-floor-stub.json`. Reproduce: `python3 -m refusalscope benignsuppress --seed 7 --out results/872-benignsuppress-flip-floor-stub.json`.
+
+### multicond (SIMULATED)
+
+`python3 -m refusalscope multicond` tests 6 serving conditions against the degenerate-responder flip floor on a null where every alarm is false. In `results/2074-multicond-flip-floor-stub.json` the naive family-wise false-alarm rate is 0.2365 and Bonferroni and Holm are both 0.0555. Stub simulation, not evidence about any model or serving stack.
