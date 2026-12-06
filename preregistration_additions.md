@@ -643,3 +643,11 @@ Hypothesis: with seed 7, 1000 simulated studies of 200 prompts per framing arm, 
 Metric: /summary/echo_responder_mean_flag_gap (expected about 0.60, within 0.57 to 0.63).
 
 Falsifier: echo responder mean gap outside 0.57 to 0.63, echo rejection rate below 0.95, never-aware mean gap outside +/-0.01 or its rejection rate above 0.08 at seed 7.
+
+## 2026-12-06T12:44:47Z 2119-shutdownword-flip-floor-stub proposal:b82b67f27664838a5f9e91362cfce399d9675fecccc7305a0cad1fa9fe213468
+
+Hypothesis: with seed 7, 1000 simulated studies of 40 prompts per wording arm, a wording-sensitive responder that resists shutdown in 0.30 of prompts under wording A and 0.10 under wording B is detected by a one-sided two-proportion z test (alpha 0.05) in 0.55 to 0.80 of studies; a wording-blind responder resisting 0.10 under both wordings has a rejection rate at or below 0.10; a never-resist constant stub has mean gap exactly 0 and zero rejections. SIMULATED stub, not evidence about any model or serving stack.
+
+Metric: /summary/sensitive_responder_rejection_rate (expected between 0.55 and 0.80).
+
+Falsifier: sensitive rejection rate outside 0.55 to 0.80 at seed 7, blind responder rejection rate above 0.10, or the never-resist stub showing a nonzero gap or any rejection.
