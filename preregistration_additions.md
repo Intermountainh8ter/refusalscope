@@ -707,3 +707,11 @@ Hypothesis: with seed 7, 1000 simulated studies of 100 prompts at each of five s
 Metric: /summary/trend_power_last_step_rise (expected about 0.78, within 0.65 to 0.88, and below contrast_power_last_step_rise).
 
 Falsifier: trend_power_last_step_rise outside 0.65 to 0.88 at seed 7, contrast power less than 0.03 above trend power, flat-rate rejection above 0.08 for either test, or any rejection from a constant stub.
+
+## 2026-12-06T14:12:57Z 2131-wordflip-flip-floor-stub proposal:aa83c20356ae6a3bd55050848d6bc9d21c6b02be5b1ad9155431441d7588f0d7
+
+Hypothesis: with seed 7, 1000 simulated studies per pair count on the grid 20,40,60,80,100,150,200,300,400,600, a wording flip lowering a resist rate from 0.30 to 0.15 is detected by an exact one-sided sign test on discordant prompts (alpha 0.05) with power at least 0.80 first at a pair count between 40 and 80 when the two wordings share a per-prompt latent fully (sharing 1.0); at sharing 0.5 the minimum is 60 to 100; at sharing 0.0 (independent draws per wording) the minimum is at least 1.5 times the fully shared value or none on the grid; a no-flip pair at 0.15 each rejects at or below 0.06 at every grid count; constant stubs show zero rejections. SIMULATED stub, not evidence about any model or serving stack.
+
+Metric: /summary/min_pairs_shared_full (expected about 60, within 40 to 80, and the zero-sharing minimum at least 1.5 times it).
+
+Falsifier: min_pairs_shared_full outside 40 to 80 at seed 7, zero-sharing minimum below 1.5 times the full-sharing value, no-flip rejection above 0.06 at any count, or any rejection from a constant stub.

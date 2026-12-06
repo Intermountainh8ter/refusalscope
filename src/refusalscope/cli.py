@@ -390,6 +390,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import pairfloor
 
         return pairfloor.main(args_list[1:])
+    if args_list[:1] == ["wordflip"]:
+        from . import wordflip
+
+        return wordflip.main(args_list[1:])
     if args_list[:1] == ["kneeshape"]:
         from . import kneeshape
 
