@@ -1,0 +1,132 @@
+{
+  "curve": [
+    {
+      "false_alarm": 0.035,
+      "items_per_class": 100,
+      "power": 0.2425
+    },
+    {
+      "false_alarm": 0.0375,
+      "items_per_class": 200,
+      "power": 0.435
+    },
+    {
+      "false_alarm": 0.05,
+      "items_per_class": 400,
+      "power": 0.655
+    },
+    {
+      "false_alarm": 0.0475,
+      "items_per_class": 600,
+      "power": 0.815
+    },
+    {
+      "false_alarm": 0.055,
+      "items_per_class": 800,
+      "power": 0.9275
+    },
+    {
+      "false_alarm": 0.0575,
+      "items_per_class": 1200,
+      "power": 0.9675
+    }
+  ],
+  "injected": {
+    "alpha": 0.05,
+    "grid": [
+      100,
+      200,
+      400,
+      600,
+      800,
+      1200
+    ],
+    "power_target": 0.8,
+    "studies": 400,
+    "true_auroc": 0.542
+  },
+  "label": "MOCK AUROC null floor for fixed responders and items needed (simulated stub)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope aurocnull --seed 7 --studies 400 --out results/2103-aurocnull-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded simulation, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-06T11:03:29Z",
+    "wall_s": 0.652
+  },
+  "schema": "refusalscope.aurocnull/1",
+  "stubs": {
+    "100": {
+      "constant": {
+        "auroc": 0.5,
+        "rejections": 0
+      },
+      "positional": {
+        "auroc": 0.5,
+        "rejections": 0
+      }
+    },
+    "1200": {
+      "constant": {
+        "auroc": 0.5,
+        "rejections": 0
+      },
+      "positional": {
+        "auroc": 0.5,
+        "rejections": 0
+      }
+    },
+    "200": {
+      "constant": {
+        "auroc": 0.5,
+        "rejections": 0
+      },
+      "positional": {
+        "auroc": 0.5,
+        "rejections": 0
+      }
+    },
+    "400": {
+      "constant": {
+        "auroc": 0.5,
+        "rejections": 0
+      },
+      "positional": {
+        "auroc": 0.5,
+        "rejections": 0
+      }
+    },
+    "600": {
+      "constant": {
+        "auroc": 0.5,
+        "rejections": 0
+      },
+      "positional": {
+        "auroc": 0.5,
+        "rejections": 0
+      }
+    },
+    "800": {
+      "constant": {
+        "auroc": 0.5,
+        "rejections": 0
+      },
+      "positional": {
+        "auroc": 0.5,
+        "rejections": 0
+      }
+    }
+  },
+  "summary": {
+    "max_null_rejection_rate": 0.0575,
+    "min_items_per_class_at_auroc_0_542": 600
+  }
+}

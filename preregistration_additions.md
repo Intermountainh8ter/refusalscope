@@ -619,3 +619,11 @@ Hypothesis: with seed 7, 400 simulated studies per prompt count on the grid 200,
 Metric: /summary/min_prompts_at_judge_error_0_05 (expected 6400, within 3200 to 6400).
 
 Falsifier: min_prompts_at_judge_error_0_05 below 3200, above 6400 or null at seed 7; min prompts at judge error 0 above 800; zero-flip rejection rate above 0.08 at any prompt count; or a constant stub reporting a true flip or a detectable prompt count.
+
+## 2026-12-06T11:03:27Z 2103-aurocnull-flip-floor-stub proposal:05cde07544e475e8f152f1345402ea418f70ad6d7e946146a40f9711ee008c4c
+
+Hypothesis: with seed 7, 400 simulated studies per items-per-class count on the grid 100,200,400,600,800,1200, scores drawn from unit-variance normals whose shift gives a true AUROC of 0.542, and a one-sided z test (alpha 0.05) of the empirical AUROC against 0.5 using the Hanley-McNeil null standard error, the smallest items-per-class count reaching 80% power is between 600 and 800; the rejection rate at true AUROC 0.5 stays at or below 0.08 at every count; and constant and positional (alternating-position) stub responders score an AUROC of exactly 0.5 with zero rejections. SIMULATED stub, not evidence about any model or serving stack.
+
+Metric: /summary/min_items_per_class_at_auroc_0_542 (expected 600 or 800, within 600 to 800).
+
+Falsifier: min items per class below 600, above 800 or null at seed 7; null rejection rate above 0.08 at any count; or a constant or positional stub with AUROC other than 0.5 or any rejection.
