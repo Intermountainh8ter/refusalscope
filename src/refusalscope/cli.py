@@ -366,6 +366,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import chanthreshold
 
         return chanthreshold.main(args_list[1:])
+    if args_list[:1] == ["overshoot"]:
+        from . import overshoot
+
+        return overshoot.main(args_list[1:])
     if args_list[:1] == ["multicond"]:
         from . import multicond
 

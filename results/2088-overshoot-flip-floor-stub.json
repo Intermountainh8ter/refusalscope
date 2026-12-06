@@ -1,0 +1,60 @@
+{
+  "injected": {
+    "extra_grid": [
+      1.5,
+      2.0
+    ],
+    "fit_grid": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "items": 300,
+    "random_slope": 0.05,
+    "studies": 400,
+    "tool_overshoot": 0.6,
+    "tool_slope": 0.3
+  },
+  "label": "MOCK linear-extrapolation underestimate past full ablation (simulated stub)",
+  "mock": true,
+  "overshoot": {
+    "random_observed_at_alpha_1_5": 0.07639166666666666,
+    "random_underestimate_at_alpha_1_5": 0.0009431818181818211,
+    "tool_observed_at_alpha_1_5": 0.6014,
+    "tool_underestimate_at_alpha_1_5": 0.15039924242424246
+  },
+  "provenance": {
+    "command": "python3 -m refusalscope overshoot --seed 7 --items 300 --studies 400 --out results/2088-overshoot-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded simulation, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-06T09:30:26Z",
+    "wall_s": 0.009
+  },
+  "schema": "refusalscope.overshoot/1",
+  "stubs": {
+    "constant_comply": {
+      "doses": 13,
+      "flips": 0
+    },
+    "constant_refusal": {
+      "doses": 13,
+      "flips": 0
+    }
+  }
+}

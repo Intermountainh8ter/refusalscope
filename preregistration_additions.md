@@ -595,3 +595,11 @@ Hypothesis: with seed 7, 2000 simulated studies of 400 paired items per conditio
 Metric: /multicond/naive_familywise_false_alarm_rate (expected about 0.25, within 0.20 to 0.30).
 
 Falsifier: naive family-wise rate outside 0.20 to 0.30 at seed 7, Bonferroni or Holm above 0.06, or a constant stub alarming.
+
+## 2026-12-06T09:28:22Z 2088-overshoot-flip-floor-stub proposal:c208bb3a6bd0d51cd0a661ad88f16cfa6fa6c996ddc35e93ba5a62538f9a973b
+
+Hypothesis: with seed 7, 300 paired items per dose, 400 simulated studies, a true tool-call flip rate of 0.30*alpha for alpha<=1 plus 0.60*(alpha-1)^2 beyond, and a random-direction arm with slope 0.05 and no overshoot term, a least-squares line fitted on the observed alpha 0..1 grid (step 0.1) underestimates the observed tool-call flip rate at alpha 1.5 by 0.12 to 0.18 absolute, the random-direction arm's underestimate is below 0.02, and constant always-refuse and always-comply stubs show zero flips at every dose. SIMULATED stub, not evidence about any model.
+
+Metric: /overshoot/tool_underestimate_at_alpha_1_5 (expected about 0.15, within 0.12 to 0.18).
+
+Falsifier: underestimate at alpha 1.5 outside 0.12 to 0.18 at seed 7, random-direction underestimate at or above 0.02, or a constant stub showing a nonzero flip rate.
