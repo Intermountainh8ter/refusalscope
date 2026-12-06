@@ -1,0 +1,37 @@
+{
+  "injected": {
+    "alpha": 0.05,
+    "base_rate": 0.1,
+    "prompts_per_step": 100,
+    "serving_offset_sd": 0.03,
+    "slope_per_step": 0.03,
+    "steps": 5,
+    "studies": 1000
+  },
+  "label": "MOCK ablation-strength trend test power (simulated stub)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope strengthtrend --seed 7 --out results/2124-strengthtrend-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded simulation, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-06T13:21:47Z",
+    "wall_s": 0.011
+  },
+  "schema": "refusalscope.strengthtrend/1",
+  "summary": {
+    "constant_full_stub_rejection_rate": 0.0,
+    "constant_zero_stub_rejection_rate": 0.0,
+    "dose_detection_rate_no_floor": 0.854,
+    "dose_detection_rate_with_floor": 0.787,
+    "flat_rejection_rate_no_floor": 0.036,
+    "flat_rejection_rate_with_floor": 0.123
+  }
+}

@@ -675,3 +675,11 @@ Hypothesis: with seed 7, 1000 simulated studies of 40 shared prompts run under b
 Metric: /summary/paired_nested_rejection_rate (expected about 0.92, within 0.86 to 0.97).
 
 Falsifier: paired nested rejection rate outside 0.86 to 0.97 at seed 7, independent-draw paired rate outside 0.58 to 0.76, or any rejection in the no-shift nested pair.
+
+## 2026-12-06T13:21:44Z 2124-strengthtrend-flip-floor-stub proposal:e9a6add1121ef47d50882f5c8509fbd060b40f0ccd6016edce3aa66bcd086006
+
+Hypothesis: with seed 7, 1000 simulated studies of 100 prompts at each of five strength steps (0 to 4), a tool-call invalid rate of 0.10 at step 0 rising by 0.03 per step is detected by a one-sided Cochran-Armitage trend test (alpha 0.05) in 0.78 to 0.92 of studies; a flat 0.10 rate has a rejection rate at or below 0.08; a flat 0.10 rate with an independent per-step serving offset of standard deviation 0.03 has a rejection rate above 0.08 (false dose-response from serving noise); constant stubs show zero rejections. SIMULATED stub, not evidence about any model or serving stack.
+
+Metric: /summary/dose_detection_rate_no_floor (expected about 0.85, within 0.78 to 0.92).
+
+Falsifier: dose_detection_rate_no_floor outside 0.78 to 0.92 at seed 7, flat-rate rejection above 0.08, flat-with-offset rejection at or below 0.08, or any rejection from a constant stub.

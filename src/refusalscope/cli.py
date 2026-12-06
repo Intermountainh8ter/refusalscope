@@ -382,6 +382,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import pairedplace
 
         return pairedplace.main(args_list[1:])
+    if args_list[:1] == ["strengthtrend"]:
+        from . import strengthtrend
+
+        return strengthtrend.main(args_list[1:])
     if args_list[:1] == ["promptsarm"]:
         from . import promptsarm
 
