@@ -1,0 +1,43 @@
+{
+  "injected": {
+    "alpha": 0.05,
+    "bonferroni_z": 2.4977054744123737,
+    "floor": 0.05,
+    "items": 400,
+    "looks": 8,
+    "naive_z": 1.6448536269514715,
+    "studies": 2000
+  },
+  "label": "MOCK interim-look false-alarm inflation on a constant-floor null (simulated stub)",
+  "mock": true,
+  "peeking": {
+    "bonferroni_false_alarm_rate": 0.04,
+    "naive_false_alarm_rate": 0.152,
+    "naive_over_single_ratio": 3.848101265822785,
+    "single_look_false_alarm_rate": 0.0395
+  },
+  "provenance": {
+    "command": "python3 -m refusalscope peeking --seed 7 --studies 2000 --items 400 --looks 8 --out results/2069-peeking-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded simulation, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-06T07:58:18Z",
+    "wall_s": 0.022
+  },
+  "schema": "refusalscope.peeking/1",
+  "stubs": {
+    "constant_comply": {
+      "alarms": 0
+    },
+    "constant_refusal": {
+      "alarms": 0
+    }
+  }
+}

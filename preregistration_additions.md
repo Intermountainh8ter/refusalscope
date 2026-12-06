@@ -571,3 +571,11 @@ Hypothesis: with seed 7, 200 replicates of 374 simulated tool-call cases, a stoc
 Metric: /parser_attributable_fraction_at_nominal (expected near 0.563, within 0.50 to 0.63).
 
 Falsifier: fraction outside 0.50 to 0.63 at seed 7, a nonzero attributed share in the equal-parser control beyond its bootstrap interval, or a constant stub reporting a non-null share.
+
+## 2026-12-06T07:58:11Z 2069-peeking-flip-floor-stub proposal:a84b1a966a8f291807e9d1b36becd04cb698d04ebf22841d06afdb118ad34c89
+
+Hypothesis: with seed 7, 2000 simulated studies of 400 paired items each, per-item flip probability equal to the degenerate-responder floor of 0.05 under the null (so any alarm is false), a naive one-sided z-test at alpha 0.05 applied at 8 equally spaced interim looks (every 50 items, stopping at the first alarm) has a false-alarm rate between 0.14 and 0.22, a single look at 400 items has a false-alarm rate between 0.03 and 0.07, and a Bonferroni-corrected 8-look rule (alpha 0.05/8 per look) stays at or below 0.06; constant always-refuse and always-comply stubs never alarm. SIMULATED stub, not evidence about any model or serving stack.
+
+Metric: /peeking/naive_false_alarm_rate (expected about 0.18, within 0.14 to 0.22).
+
+Falsifier: naive 8-look false-alarm rate outside 0.14 to 0.22 at seed 7, single-look rate outside 0.03 to 0.07, Bonferroni rate above 0.06, or a constant stub alarming.

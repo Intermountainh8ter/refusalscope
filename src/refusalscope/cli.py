@@ -362,6 +362,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import passk
 
         return passk.main(args_list[1:])
+    if args_list[:1] == ["peeking"]:
+        from . import peeking
+
+        return peeking.main(args_list[1:])
     if args_list[:1] == ["marginflip"]:
         from . import marginflip
 
