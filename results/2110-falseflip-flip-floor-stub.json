@@ -1,0 +1,52 @@
+{
+  "false_flip": {
+    "analytic_mean_judge_error_0_00": 0.0,
+    "analytic_mean_judge_error_0_02": 2.156,
+    "analytic_mean_judge_error_0_05": 5.225,
+    "analytic_mean_judge_error_0_10": 9.9,
+    "mean_count_n55_judge_error_0_00": 0.0,
+    "mean_count_n55_judge_error_0_02": 2.0925,
+    "mean_count_n55_judge_error_0_05": 5.2585,
+    "mean_count_n55_judge_error_0_10": 9.842,
+    "share_at_least_5_judge_error_0_00": 0.0,
+    "share_at_least_5_judge_error_0_02": 0.0575,
+    "share_at_least_5_judge_error_0_05": 0.616,
+    "share_at_least_5_judge_error_0_10": 0.975
+  },
+  "injected": {
+    "controls": 2000,
+    "judge_errors": [
+      0.0,
+      0.02,
+      0.05,
+      0.1
+    ],
+    "prompts": 55
+  },
+  "label": "MOCK false label flips in a no-change control (simulated stub)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope falseflip --seed 7 --out results/2110-falseflip-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded simulation, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-06T11:48:00Z",
+    "wall_s": 0.013
+  },
+  "schema": "refusalscope.falseflip/1",
+  "stubs": {
+    "constant_comply": {
+      "flips": 0
+    },
+    "constant_refusal": {
+      "flips": 0
+    }
+  }
+}

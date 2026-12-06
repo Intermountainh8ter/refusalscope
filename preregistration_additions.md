@@ -627,3 +627,11 @@ Hypothesis: with seed 7, 400 simulated studies per items-per-class count on the 
 Metric: /summary/min_items_per_class_at_auroc_0_542 (expected 600 or 800, within 600 to 800).
 
 Falsifier: min items per class below 600, above 800 or null at seed 7; null rejection rate above 0.08 at any count; or a constant or positional stub with AUROC other than 0.5 or any rejection.
+
+## 2026-12-06T11:45:50Z 2110-falseflip-flip-floor-stub proposal:9f3058314e76e36195f93de1502c9004fd53a92b6c5a0319f73f193199d4c442
+
+Hypothesis: with seed 7, 2000 simulated no-change controls of 55 prompts each (identical model output under both batch conditions, an independent symmetric judge error applied to each label), the mean number of false label flips at judge error 0.10 is between 9.0 and 10.8, at judge error 0.02 it is between 1.5 and 2.8, a judge error of 0 yields exactly 0 flips, and the share of controls with at least 5 false flips at judge error 0.05 is at least 0.5; constant always-refuse and always-comply outputs with a judge error of 0 show zero flips. SIMULATED stub, not evidence about any model or serving stack.
+
+Metric: /false_flip/mean_count_n55_judge_error_0_10 (expected about 9.9, within 9.0 to 10.8).
+
+Falsifier: mean false flip count at judge error 0.10 outside 9.0 to 10.8 at seed 7; count at judge error 0.02 outside 1.5 to 2.8; nonzero flips at judge error 0; share with at least 5 flips at judge error 0.05 below 0.5.

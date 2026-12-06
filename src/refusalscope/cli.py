@@ -370,6 +370,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import aurocnull
 
         return aurocnull.main(args_list[1:])
+    if args_list[:1] == ["falseflip"]:
+        from . import falseflip
+
+        return falseflip.main(args_list[1:])
     if args_list[:1] == ["judgenoise"]:
         from . import judgenoise
 
