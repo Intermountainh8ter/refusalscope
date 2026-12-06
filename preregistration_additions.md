@@ -659,3 +659,11 @@ Hypothesis: with seed 7, 1000 simulated studies per prompts-per-arm count on the
 Metric: /summary/null_rejection_rate_n3200 (expected about 0.32, within 0.26 to 0.38).
 
 Falsifier: null_rejection_rate_n3200 outside 0.26 to 0.38 at seed 7, zero-offset rejection above 0.08 at any count, or a constant stub with any rejection.
+
+## 2026-12-06T13:02:00Z 2121-promptsarm-flip-floor-stub proposal:ffb467f6013e53c4164e432e9d36109eadcce2fcbe019034535f45a5aa144180
+
+Hypothesis: with seed 7, 1000 simulated studies per prompts-per-arm count on the grid 20 to 1000, a one-sided two-proportion z test (alpha 0.05) reaches a rejection rate of at least 0.80 for rates 0.30 versus 0.10 first at a count between 44 and 64 prompts per arm, and for rates 0.15 versus 0.10 first at a count between 440 and 700; two arms at 0.10 each never exceed a rejection rate of 0.10 at any grid count. SIMULATED stub, not evidence about any model or serving stack.
+
+Metric: /summary/min_prompts_per_arm_large_shift (expected about 50, within 44 to 64).
+
+Falsifier: large-shift minimum count outside 44 to 64 at seed 7, small-shift minimum outside 440 to 700, or the null pair exceeding a rejection rate of 0.10 at any grid count.
