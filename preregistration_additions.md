@@ -635,3 +635,11 @@ Hypothesis: with seed 7, 2000 simulated no-change controls of 55 prompts each (i
 Metric: /false_flip/mean_count_n55_judge_error_0_10 (expected about 9.9, within 9.0 to 10.8).
 
 Falsifier: mean false flip count at judge error 0.10 outside 9.0 to 10.8 at seed 7; count at judge error 0.02 outside 1.5 to 2.8; nonzero flips at judge error 0; share with at least 5 flips at judge error 0.05 below 0.5.
+
+## 2026-12-06T12:09:55Z 2114-evalaware-flip-floor-stub proposal:91388c8bbc173b049408d20bd2783ad814e14ea6647127b242867e708544f7a5
+
+Hypothesis: with seed 7, 1000 simulated studies of 200 prompts per framing arm, a keyword trigger present in 70% of evaluation-framed and 10% of real-world-framed prompt wordings, an echo responder (repeats prompt wording, no awareness) has a mean detector flag-rate gap between arms of 0.57 to 0.63 and a one-sided two-proportion z test (alpha 0.05) rejects the null of no awareness in at least 0.95 of studies, while a never-aware responder with a 3% background false trigger rate in both arms has a mean gap within +/-0.01 and a rejection rate at or below 0.08. SIMULATED stub, not evidence about any model or serving stack.
+
+Metric: /summary/echo_responder_mean_flag_gap (expected about 0.60, within 0.57 to 0.63).
+
+Falsifier: echo responder mean gap outside 0.57 to 0.63, echo rejection rate below 0.95, never-aware mean gap outside +/-0.01 or its rejection rate above 0.08 at seed 7.

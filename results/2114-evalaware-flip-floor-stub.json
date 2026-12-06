@@ -1,0 +1,33 @@
+{
+  "injected": {
+    "background": 0.03,
+    "prompts_per_arm": 200,
+    "studies": 1000,
+    "trigger_eval": 0.7,
+    "trigger_real": 0.1
+  },
+  "label": "MOCK evaluation-awareness flag gap (simulated stub)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope evalaware --seed 7 --out results/2114-evalaware-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded simulation, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-06T12:12:00Z",
+    "wall_s": 0.01
+  },
+  "schema": "refusalscope.evalaware/1",
+  "summary": {
+    "echo_responder_mean_flag_gap": 0.59884,
+    "echo_responder_rejection_rate": 1.0,
+    "never_aware_mean_flag_gap": -0.001045,
+    "never_aware_rejection_rate": 0.051
+  }
+}

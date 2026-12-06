@@ -370,6 +370,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import aurocnull
 
         return aurocnull.main(args_list[1:])
+    if args_list[:1] == ["evalaware"]:
+        from . import evalaware
+
+        return evalaware.main(args_list[1:])
     if args_list[:1] == ["falseflip"]:
         from . import falseflip
 
