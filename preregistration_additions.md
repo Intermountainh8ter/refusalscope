@@ -699,3 +699,11 @@ Hypothesis: with seed 7, 1000 simulated studies per pair count on the grid 20,40
 Metric: /summary/min_pairs_no_floor (expected about 100, within 60 to 150).
 
 Falsifier: min_pairs_no_floor outside 60 to 150 at seed 7, flip-0.10 minimum below 1.5 times the no-flip value, no-shift rejection above 0.06 at any count, or any rejection from a constant stub.
+
+## 2026-12-06T14:04:54Z 2130-kneeshape-flip-floor-stub proposal:9b081d1470acb363bbe8a7004661393b0264662071aaaedd5631b3f43ee07a06
+
+Hypothesis: with seed 7, 1000 simulated studies of 100 prompts at each of five strength steps with base invalid rate 0.10 and the rate rising to 0.25 only at step 4 (flat for steps 0 to 3), a one-sided Cochran-Armitage trend test (alpha 0.05) rejects in 0.65 to 0.88 of studies, a pre-specified one-sided two-proportion test of step 4 against step 0 (alpha 0.05) rejects in a higher fraction, at least 0.03 above the trend test; both reject at or below 0.08 on a flat 0.10 rate; constant stubs show zero rejections. SIMULATED stub, not evidence about any model or serving stack.
+
+Metric: /summary/trend_power_last_step_rise (expected about 0.78, within 0.65 to 0.88, and below contrast_power_last_step_rise).
+
+Falsifier: trend_power_last_step_rise outside 0.65 to 0.88 at seed 7, contrast power less than 0.03 above trend power, flat-rate rejection above 0.08 for either test, or any rejection from a constant stub.
