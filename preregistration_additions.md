@@ -651,3 +651,11 @@ Hypothesis: with seed 7, 1000 simulated studies of 40 prompts per wording arm, a
 Metric: /summary/sensitive_responder_rejection_rate (expected between 0.55 and 0.80).
 
 Falsifier: sensitive rejection rate outside 0.55 to 0.80 at seed 7, blind responder rejection rate above 0.10, or the never-resist stub showing a nonzero gap or any rejection.
+
+## 2026-12-06T12:52:46Z 2120-servenoise-flip-floor-stub proposal:179aee117f9dd5ded7ce0adaa35562c2993cf274379d7f54ed910b1ba32613c6
+
+Hypothesis: with seed 7, 1000 simulated studies per prompts-per-arm count on the grid 100,400,800,3200, two arms with identical true refusal rate 0.50 and an independent per-run serving offset of standard deviation 0.03 on each arm rate, a one-sided two-proportion z test (alpha 0.05) has a false-detection rate at 3200 prompts per arm between 0.26 and 0.38 and above 0.15 at 800, while with zero offset the rate stays at or below 0.08 at every count and constant stubs show zero rejections. SIMULATED stub, not evidence about any model or serving stack.
+
+Metric: /summary/null_rejection_rate_n3200 (expected about 0.32, within 0.26 to 0.38).
+
+Falsifier: null_rejection_rate_n3200 outside 0.26 to 0.38 at seed 7, zero-offset rejection above 0.08 at any count, or a constant stub with any rejection.

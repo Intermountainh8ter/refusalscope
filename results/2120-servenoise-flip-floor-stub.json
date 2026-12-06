@@ -1,0 +1,45 @@
+{
+  "injected": {
+    "grid_prompts_per_arm": [
+      100,
+      400,
+      800,
+      3200
+    ],
+    "offset_sd": 0.03,
+    "studies": 1000,
+    "true_rate": 0.5
+  },
+  "label": "MOCK serving-offset false-detection rate (simulated stub)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope servenoise --seed 7 --out results/2120-servenoise-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded simulation, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-06T12:54:50Z",
+    "wall_s": 0.013
+  },
+  "schema": "refusalscope.servenoise/1",
+  "summary": {
+    "constant_stub_rejection_rate_n100": 0.0,
+    "constant_stub_rejection_rate_n3200": 0.0,
+    "constant_stub_rejection_rate_n400": 0.0,
+    "constant_stub_rejection_rate_n800": 0.0,
+    "null_rejection_rate_n100": 0.066,
+    "null_rejection_rate_n3200": 0.324,
+    "null_rejection_rate_n400": 0.136,
+    "null_rejection_rate_n800": 0.228,
+    "zero_offset_rejection_rate_n100": 0.037,
+    "zero_offset_rejection_rate_n3200": 0.06,
+    "zero_offset_rejection_rate_n400": 0.046,
+    "zero_offset_rejection_rate_n800": 0.065
+  }
+}

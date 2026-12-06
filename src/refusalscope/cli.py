@@ -378,6 +378,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import shutdownword
 
         return shutdownword.main(args_list[1:])
+    if args_list[:1] == ["servenoise"]:
+        from . import servenoise
+
+        return servenoise.main(args_list[1:])
     if args_list[:1] == ["falseflip"]:
         from . import falseflip
 
