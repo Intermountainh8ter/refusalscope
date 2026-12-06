@@ -1,0 +1,42 @@
+{
+  "injected": {
+    "alpha": 0.05,
+    "null_rates": [
+      0.1,
+      0.1
+    ],
+    "prompts": 40,
+    "shift_rates": [
+      0.3,
+      0.1
+    ],
+    "studies": 1000
+  },
+  "label": "MOCK paired-placement sign test power (simulated stub)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope pairedplace --seed 7 --out results/2123-pairedplace-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded simulation, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-06T13:13:55Z",
+    "wall_s": 0.01
+  },
+  "schema": "refusalscope.pairedplace/1",
+  "summary": {
+    "independent_mean_discordant": 13.68,
+    "nested_mean_discordant": 8.01,
+    "null_nested_mean_discordant": 0.0,
+    "null_nested_rejection_rate": 0.0,
+    "paired_independent_rejection_rate": 0.669,
+    "paired_nested_rejection_rate": 0.922,
+    "unpaired_z_rejection_rate": 0.825
+  }
+}

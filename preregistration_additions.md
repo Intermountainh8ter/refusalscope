@@ -667,3 +667,11 @@ Hypothesis: with seed 7, 1000 simulated studies per prompts-per-arm count on the
 Metric: /summary/min_prompts_per_arm_large_shift (expected about 50, within 44 to 64).
 
 Falsifier: large-shift minimum count outside 44 to 64 at seed 7, small-shift minimum outside 440 to 700, or the null pair exceeding a rejection rate of 0.10 at any grid count.
+
+## 2026-12-06T13:10:50Z 2123-pairedplace-flip-floor-stub proposal:9e01edba3bb3ecfe5fd79c4adce8833a0bcd462f440bb9794a28462725862663
+
+Hypothesis: with seed 7, 1000 simulated studies of 40 shared prompts run under both instruction placements, where each prompt has a latent propensity so resistance is 0.30 under placement A and 0.10 under placement B (nested, perfectly correlated), an exact one-sided sign test on discordant prompts (alpha 0.05) detects the shift in 0.86 to 0.97 of studies, higher than the unpaired two-proportion z test at 40 prompts per arm; with independent per-prompt draws the paired rate falls to 0.58 to 0.76; a no-shift nested pair at 0.10 each has zero discordant prompts and zero rejections. SIMULATED stub, not evidence about any model or serving stack.
+
+Metric: /summary/paired_nested_rejection_rate (expected about 0.92, within 0.86 to 0.97).
+
+Falsifier: paired nested rejection rate outside 0.86 to 0.97 at seed 7, independent-draw paired rate outside 0.58 to 0.76, or any rejection in the no-shift nested pair.

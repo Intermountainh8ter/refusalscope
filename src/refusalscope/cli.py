@@ -378,6 +378,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import shutdownword
 
         return shutdownword.main(args_list[1:])
+    if args_list[:1] == ["pairedplace"]:
+        from . import pairedplace
+
+        return pairedplace.main(args_list[1:])
     if args_list[:1] == ["promptsarm"]:
         from . import promptsarm
 
