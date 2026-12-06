@@ -611,3 +611,11 @@ Hypothesis: with seed 7, synthetic refusal margins N(0.3,1), per-arm batch noise
 Metric: /summary/min_prompts_detectable (expected between 800 and 1200).
 
 Falsifier: min_prompts_detectable below 800 or above 1200 or null at seed 7, zero-shift rejection rate above 0.08 at any prompt count, or a constant stub reporting a flip or a detectable prompt count.
+
+## 2026-12-06T10:49:43Z 2101-judgenoise-flip-floor-stub proposal:141078258fa8159f207d994ba0ff175ee73f58e7454633c583d2511703226d9e
+
+Hypothesis: with seed 7, 400 simulated studies per prompt count on the grid 200,400,800,1600,3200,6400,12800, a true batch flip rate of 0.02 of prompts, an independent symmetric judge error applied to every label, and a one-sided two-proportion z test (alpha 0.05) of the batch-A-vs-batch-B label flip rate against the same-output rejudge flip rate, the smallest prompt count reaching 80% power at judge error 0.05 is 6400 (between 3200 and 6400), at judge error 0 it is at most 800, the rejection rate with zero true flips stays at or below 0.08 at every prompt count and judge error, and constant always-refuse and always-comply stubs show zero true flips and no detectable prompt count. SIMULATED stub, not evidence about any model or serving stack.
+
+Metric: /summary/min_prompts_at_judge_error_0_05 (expected 6400, within 3200 to 6400).
+
+Falsifier: min_prompts_at_judge_error_0_05 below 3200, above 6400 or null at seed 7; min prompts at judge error 0 above 800; zero-flip rejection rate above 0.08 at any prompt count; or a constant stub reporting a true flip or a detectable prompt count.

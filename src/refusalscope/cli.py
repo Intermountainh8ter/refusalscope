@@ -366,6 +366,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import chanthreshold
 
         return chanthreshold.main(args_list[1:])
+    if args_list[:1] == ["judgenoise"]:
+        from . import judgenoise
+
+        return judgenoise.main(args_list[1:])
     if args_list[:1] == ["tmplvariants"]:
         from . import tmplvariants
 

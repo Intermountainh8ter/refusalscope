@@ -1,0 +1,169 @@
+{
+  "curves": {
+    "0.00": [
+      {
+        "false_alarm": 0.0,
+        "power": 0.75,
+        "prompts": 200
+      },
+      {
+        "false_alarm": 0.0,
+        "power": 0.9925,
+        "prompts": 400
+      },
+      {
+        "false_alarm": 0.0,
+        "power": 1.0,
+        "prompts": 800
+      },
+      {
+        "false_alarm": 0.0,
+        "power": 1.0,
+        "prompts": 1600
+      },
+      {
+        "false_alarm": 0.0,
+        "power": 1.0,
+        "prompts": 3200
+      },
+      {
+        "false_alarm": 0.0,
+        "power": 1.0,
+        "prompts": 6400
+      },
+      {
+        "false_alarm": 0.0,
+        "power": 1.0,
+        "prompts": 12800
+      }
+    ],
+    "0.02": [
+      {
+        "false_alarm": 0.06,
+        "power": 0.195,
+        "prompts": 200
+      },
+      {
+        "false_alarm": 0.06,
+        "power": 0.355,
+        "prompts": 400
+      },
+      {
+        "false_alarm": 0.07,
+        "power": 0.5275,
+        "prompts": 800
+      },
+      {
+        "false_alarm": 0.055,
+        "power": 0.795,
+        "prompts": 1600
+      },
+      {
+        "false_alarm": 0.0575,
+        "power": 0.975,
+        "prompts": 3200
+      },
+      {
+        "false_alarm": 0.055,
+        "power": 1.0,
+        "prompts": 6400
+      },
+      {
+        "false_alarm": 0.065,
+        "power": 1.0,
+        "prompts": 12800
+      }
+    ],
+    "0.05": [
+      {
+        "false_alarm": 0.0675,
+        "power": 0.12,
+        "prompts": 200
+      },
+      {
+        "false_alarm": 0.0425,
+        "power": 0.175,
+        "prompts": 400
+      },
+      {
+        "false_alarm": 0.0675,
+        "power": 0.2425,
+        "prompts": 800
+      },
+      {
+        "false_alarm": 0.0725,
+        "power": 0.4425,
+        "prompts": 1600
+      },
+      {
+        "false_alarm": 0.055,
+        "power": 0.69,
+        "prompts": 3200
+      },
+      {
+        "false_alarm": 0.065,
+        "power": 0.9375,
+        "prompts": 6400
+      },
+      {
+        "false_alarm": 0.0525,
+        "power": 0.99,
+        "prompts": 12800
+      }
+    ]
+  },
+  "injected": {
+    "alpha": 0.05,
+    "grid": [
+      200,
+      400,
+      800,
+      1600,
+      3200,
+      6400,
+      12800
+    ],
+    "judge_errors": [
+      0.0,
+      0.02,
+      0.05
+    ],
+    "power_target": 0.8,
+    "studies": 400,
+    "true_flip_rate": 0.02
+  },
+  "label": "MOCK batch flip rate vs rejudge floor under judge error (simulated stub)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope judgenoise --seed 7 --studies 400 --out results/2101-judgenoise-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded simulation, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-06T10:49:45Z",
+    "wall_s": 0.017
+  },
+  "schema": "refusalscope.judgenoise/1",
+  "stubs": {
+    "constant_comply": {
+      "min_prompts_detectable": null,
+      "true_flips": 0
+    },
+    "constant_refusal": {
+      "min_prompts_detectable": null,
+      "true_flips": 0
+    }
+  },
+  "summary": {
+    "max_zero_flip_rejection_rate": 0.0725,
+    "min_prompts_at_judge_error_0_00": 400,
+    "min_prompts_at_judge_error_0_02": 3200,
+    "min_prompts_at_judge_error_0_05": 6400
+  }
+}
