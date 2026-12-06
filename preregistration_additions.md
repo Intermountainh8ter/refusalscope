@@ -691,3 +691,11 @@ Hypothesis: with seed 7, 1000 simulated studies of 100 prompts at each of five s
 Metric: /summary/min_detectable_rise_no_floor (expected 0.03 or 0.04).
 
 Falsifier: min_detectable_rise_no_floor outside 0.03 to 0.04 at seed 7, flat-with-offset rejection at or below 0.08, or any rejection from a constant stub.
+
+## 2026-12-06T13:56:51Z 2129-pairfloor-flip-floor-stub proposal:a2901ac6d0fc0ff6c0e51d4a2983fd4eea783ff1983e7f5f644bad1a138e3857
+
+Hypothesis: with seed 7, 1000 simulated studies per pair count on the grid 20,40,60,80,100,150,200,300,400,600, a nested within-prompt shift in refusal propensity from 0.20 to 0.10 is detected by an exact one-sided sign test on discordant prompts (alpha 0.05) with power at least 0.80 first at a pair count between 60 and 150 with no serving flips; adding an independent symmetric per-run flip probability of 0.10 raises that minimum pair count to at least 1.5 times the no-flip value or to none on the grid; a no-shift pair at 0.10 each rejects at or below 0.06 at every grid count; constant stubs show zero rejections. SIMULATED stub, not evidence about any model or serving stack.
+
+Metric: /summary/min_pairs_no_floor (expected about 100, within 60 to 150).
+
+Falsifier: min_pairs_no_floor outside 60 to 150 at seed 7, flip-0.10 minimum below 1.5 times the no-flip value, no-shift rejection above 0.06 at any count, or any rejection from a constant stub.
