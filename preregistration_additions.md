@@ -683,3 +683,11 @@ Hypothesis: with seed 7, 1000 simulated studies of 100 prompts at each of five s
 Metric: /summary/dose_detection_rate_no_floor (expected about 0.85, within 0.78 to 0.92).
 
 Falsifier: dose_detection_rate_no_floor outside 0.78 to 0.92 at seed 7, flat-rate rejection above 0.08, flat-with-offset rejection at or below 0.08, or any rejection from a constant stub.
+
+## 2026-12-06T13:33:36Z 2126-stepsize-flip-floor-stub proposal:380e124b08d22fac8116bc13c604f26c9312a8c39570aca8232421c1e66336a8
+
+Hypothesis: with seed 7, 1000 simulated studies of 100 prompts at each of five strength steps with base invalid rate 0.10 and a per-step rise on the grid 0.01 to 0.06, the smallest rise reaching power 0.80 under a one-sided Cochran-Armitage trend test (alpha 0.05) is 0.03 or 0.04 with no serving offset; adding an independent per-step serving offset of standard deviation 0.03 leaves a flat-rate rejection rate above 0.08 and raises the smallest detectable rise at a 0.08 or lower flat-rate false-positive cap to above the no-offset value or to none on the grid; constant stubs show zero rejections. SIMULATED stub, not evidence about any model or serving stack.
+
+Metric: /summary/min_detectable_rise_no_floor (expected 0.03 or 0.04).
+
+Falsifier: min_detectable_rise_no_floor outside 0.03 to 0.04 at seed 7, flat-with-offset rejection at or below 0.08, or any rejection from a constant stub.

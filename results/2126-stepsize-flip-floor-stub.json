@@ -1,0 +1,65 @@
+{
+  "injected": {
+    "alpha": 0.05,
+    "base_rate": 0.1,
+    "flat_cap": 0.08,
+    "power_target": 0.8,
+    "prompts_per_step": 100,
+    "serving_offset_sd": 0.03,
+    "steps": 5,
+    "studies": 1000
+  },
+  "label": "MOCK smallest detectable per-step rise (simulated stub)",
+  "mock": true,
+  "power_by_rise": {
+    "no_floor": [
+      0.253,
+      0.589,
+      0.832,
+      0.962,
+      0.996,
+      0.999
+    ],
+    "rises": [
+      0.01,
+      0.02,
+      0.03,
+      0.04,
+      0.05,
+      0.06
+    ],
+    "with_floor": [
+      0.308,
+      0.574,
+      0.743,
+      0.909,
+      0.968,
+      0.992
+    ]
+  },
+  "provenance": {
+    "command": "python3 -m refusalscope stepsize --seed 7 --out results/2126-stepsize-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded simulation, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-06T13:35:51Z",
+    "wall_s": 0.019
+  },
+  "schema": "refusalscope.stepsize/1",
+  "summary": {
+    "constant_full_stub_rejection_rate": 0.0,
+    "constant_zero_stub_rejection_rate": 0.0,
+    "flat_rejection_rate_no_floor": 0.047,
+    "flat_rejection_rate_with_floor": 0.128,
+    "min_detectable_rise_no_floor": 0.03,
+    "min_detectable_rise_with_floor_capped": null,
+    "min_detectable_rise_with_floor_uncapped": 0.04
+  }
+}

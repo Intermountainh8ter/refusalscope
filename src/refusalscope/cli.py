@@ -386,6 +386,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         from . import strengthtrend
 
         return strengthtrend.main(args_list[1:])
+    if args_list[:1] == ["stepsize"]:
+        from . import stepsize
+
+        return stepsize.main(args_list[1:])
     if args_list[:1] == ["promptsarm"]:
         from . import promptsarm
 
