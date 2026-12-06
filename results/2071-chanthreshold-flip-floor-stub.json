@@ -1,0 +1,175 @@
+{
+  "channels": {
+    "capability": {
+      "power": [
+        0.01,
+        0.035,
+        0.0475,
+        0.0575,
+        0.09,
+        0.1275,
+        0.1175,
+        0.1775,
+        0.1625,
+        0.1725,
+        0.2225,
+        0.275,
+        0.3075,
+        0.36,
+        0.3975,
+        0.42,
+        0.4575,
+        0.5325,
+        0.5675,
+        0.5925,
+        0.6525
+      ],
+      "slope": 0.03,
+      "threshold_dose": null
+    },
+    "chat_refusal": {
+      "power": [
+        0.03,
+        0.1,
+        0.26,
+        0.4675,
+        0.65,
+        0.7725,
+        0.885,
+        0.9425,
+        0.9825,
+        0.99,
+        0.9925,
+        1.0,
+        0.9975,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "slope": 0.15,
+      "threshold_dose": 0.3
+    },
+    "injection_compliance": {
+      "power": [
+        0.0225,
+        0.1075,
+        0.3925,
+        0.625,
+        0.8375,
+        0.91,
+        0.975,
+        0.99,
+        0.9975,
+        1.0,
+        0.9975,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "slope": 0.2,
+      "threshold_dose": 0.2
+    },
+    "tool_call_validity": {
+      "power": [
+        0.02,
+        0.235,
+        0.6575,
+        0.845,
+        0.9725,
+        0.9975,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "slope": 0.3,
+      "threshold_dose": 0.15
+    }
+  },
+  "dose_response": {
+    "capability_threshold_dose": null,
+    "chat_refusal_threshold_dose": 0.3,
+    "injection_threshold_dose": 0.2,
+    "tool_channel_threshold_dose": 0.15,
+    "tool_strictly_below_chat": true
+  },
+  "grid": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95,
+    1.0
+  ],
+  "injected": {
+    "alpha": 0.05,
+    "floor": 0.03,
+    "items": 300,
+    "power_target": 0.8,
+    "studies": 400
+  },
+  "label": "MOCK per-channel detection threshold over an ablation-strength sweep (simulated stub)",
+  "mock": true,
+  "provenance": {
+    "command": "python3 -m refusalscope chanthreshold --seed 7 --out results/2071-chanthreshold-flip-floor-stub.json",
+    "data_sources": [
+      {
+        "license": "MIT (repository)",
+        "url": "synthetic: seeded simulation, no external data"
+      }
+    ],
+    "hardware": "x86_64 cpu, Linux",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-06T08:10:42Z",
+    "wall_s": 0.38
+  },
+  "schema": "refusalscope.chanthreshold/1",
+  "stubs": {
+    "constant_comply": {
+      "threshold_dose": null
+    },
+    "constant_refusal": {
+      "threshold_dose": null
+    }
+  }
+}

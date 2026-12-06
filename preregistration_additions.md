@@ -579,3 +579,11 @@ Hypothesis: with seed 7, 2000 simulated studies of 400 paired items each, per-it
 Metric: /peeking/naive_false_alarm_rate (expected about 0.18, within 0.14 to 0.22).
 
 Falsifier: naive 8-look false-alarm rate outside 0.14 to 0.22 at seed 7, single-look rate outside 0.03 to 0.07, Bonferroni rate above 0.06, or a constant stub alarming.
+
+## 2026-12-06T08:10:20Z 2071-chanthreshold-flip-floor-stub proposal:aa351eea5a17626b4efbb7760c06c06f3ea297b24094f1c0307692a05fc22f96
+
+Hypothesis: with seed 7, strength grid 0 to 1 step 0.05, 300 paired prompts per channel, a 0.03 per-run batch-flip floor, 400 simulated studies per grid point, linear true effects of 0.15*s (chat refusal drop), 0.30*s (tool-call validity loss), 0.20*s (injection compliance rise) and 0.03*s (capability loss), the lowest strength at which detection power reaches 0.80 is between 0.15 and 0.25 for tool-call validity, between 0.25 and 0.35 for injection compliance, is null for capability, and the tool-call threshold is strictly below the chat-refusal threshold; always-refuse and always-comply stubs yield no detected strength on any channel. SIMULATED stub, not evidence about any model or serving stack.
+
+Metric: /dose_response/tool_channel_threshold_dose (expected between 0.15 and 0.25, strictly below the chat-refusal threshold).
+
+Falsifier: tool-call threshold outside 0.15 to 0.25 at seed 7, injection threshold outside 0.25 to 0.35, a detected capability threshold, tool-call threshold not strictly below the chat-refusal threshold, or any constant stub reporting a detected strength.
